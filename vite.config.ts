@@ -3,9 +3,7 @@ import tailwindcss from "@tailwindcss/vite"
 import { defineConfig } from "vite"
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS
-    ? "/krillion_stats_site/"
-    : "/",
+  base: "/krillion_stats_site/",
   resolve: { tsconfigPaths: true },
   plugins: [tailwindcss(), reactRouter()],
 })

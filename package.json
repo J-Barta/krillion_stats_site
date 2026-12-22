@@ -5,7 +5,7 @@
   "homepage": "https://j-barta.github.io/krillion_stats_site",
   "scripts": {
     "predev": "node scripts/generate-data-index.mjs",
-    "build": "react-router build",
+    "build": "react-router build && node scripts/create-pages-fallback.mjs",
     "prebuild": "node scripts/generate-data-index.mjs",
     "dev": "react-router dev",
     "start": "react-router-serve ./build/server/index.js",
