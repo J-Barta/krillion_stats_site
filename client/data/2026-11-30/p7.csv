@@ -1,0 +1,1444 @@
+answer,question,points,2026-11-30T05:00:02.578Z,2026-11-30T05:15:01.074Z,2026-11-30T05:29:55.376Z,2026-11-30T05:44:33.814Z,2026-11-30T05:59:54.216Z,2026-11-30T06:14:43.647Z,2026-11-30T06:29:56.207Z,2026-11-30T06:44:53.314Z,2026-11-30T06:59:38.141Z,2026-11-30T07:14:56.396Z,2026-11-30T07:29:40.242Z,2026-11-30T07:44:42.382Z
+,Name something a weather forecast predicts,,,,,,,,,,,,,
+1-hour fuel moisture,,85,,5,9,16,21,21,24,26,29,36,39,44
+10-hour fuel moisture,,85,,,,1,1,2,2,3,5,5,5,5
+100-hour fuel moisture,,85,,,,,1,2,2,3,3,4,4,4
+1000-hour fuel moisture,,85,,,,,1,1,1,1,1,1,1,1
+20-foot winds,,85,,8,21,33,45,61,78,87,97,104,109,115
+Abnormally high tides,,85,,6,25,40,60,74,88,98,110,118,122,136
+Absolute humidity,,85,,34,86,130,170,198,230,255,287,328,358,392
+Acacia pollen,,85,,4,8,14,16,19,23,26,28,30,30,32
+AccuLumen Brightness Index,,85,,,3,4,7,7,7,7,7,7,9,10
+Accumulated cyclone energy,,85,,1,3,5,5,8,8,9,11,12,12,12
+Acqua alta,,85,,,,1,1,1,1,2,2,2,3,3
+Advection frost,,85,,3,8,12,13,13,13,13,14,14,15,15
+AE index,,85,,4,11,16,24,29,34,39,44,55,58,61
+Aerosol optical depth,,85,,1,3,5,5,6,13,16,19,20,21,24
+African anticyclone,,85,,,1,1,3,5,5,6,6,6,6,7
+Air density,,85,,181,438,663,868,1051,1236,1424,1586,1755,1925,2123
+Air frost,,85,,7,17,28,40,47,53,55,63,68,76,86
+Air mass,,85,,13,34,54,70,94,112,126,134,156,171,194
+Air pressure,,60,,4142,9444,13804,18004,21878,25598,29257,32752,36596,40341,44477
+Air pressure anomaly,,85,,,,,,,,,,,,
+Air Quality Health Index,,85,,21,51,80,108,134,165,190,211,229,251,258
+Air quality index,,30,,2824,6236,9165,11917,14337,16612,18748,20695,22506,24353,26109
+Air stagnation,,85,,,3,5,8,10,10,12,13,15,19,20
+Al-Aqarib,,85,,,,,,,,,,,1,1
+Al-Hamimin,,85,,,,,,1,1,1,1,1,1,1
+Al-Kalibain,,85,,,1,1,1,1,1,1,1,1,1,1
+Al-Shabt,,85,,,,,,,,,,,1,1
+Alberta clipper,,60,,,1,4,4,5,6,6,6,6,6,6
+Alder pollen,,85,,1,1,2,2,2,2,2,2,4,4,4
+Aleutian Low,,85,,,,,,,,,,,,
+Allergy index,,60,,64,154,233,307,384,448,506,550,599,636,675
+Altimeter setting,,85,,15,39,57,73,95,104,114,124,138,148,165
+Altiplanic winter,,85,,,,,,,,,,,,
+Altocumulus,,85,,2,6,6,9,11,14,15,19,20,22,23
+Altocumulus castellanus,,85,,,1,1,1,1,3,3,4,4,4,4
+Altostratus,,85,,2,3,5,8,8,11,12,13,14,14,15
+Ammonia,,85,,9,19,27,36,44,50,55,60,67,74,82
+Anafront,,85,,1,1,2,2,2,2,2,2,2,2,2
+Annual mean temperature,,85,,1,6,6,6,9,9,10,10,11,12,14
+Annual rainfall,,85,,21,42,63,82,92,107,120,135,158,181,203
+Anticyclonic gloom,,85,,,,,,1,1,1,1,1,2,3
+Ap index,,85,,81,168,240,299,379,446,488,527,572,610,655
+Aphid migration,,85,,,,,1,2,3,4,4,4,4,4
+Apple scab,,85,,1,1,1,1,1,1,1,1,2,2,3
+Aquaplaning risk,,85,,,,,5,9,10,14,14,19,21,24
+Arctic Oscillation,,85,,2,2,3,3,3,4,5,6,6,8,8
+Arctic outbreak,,60,,3,8,8,11,16,21,22,22,24,28,29
+Areal flooding,,85,,,,1,2,5,9,12,13,13,13,15
+Arrival time of tropical-storm-force winds,,85,,1,2,2,3,3,4,4,4,5,5,5
+Arthritis index,,85,,9,16,23,31,39,47,52,55,59,63,70
+Ascochyta blight,,85,,,,,,,,,,,,
+Ash pollen,,85,,1,3,5,7,7,9,10,11,14,15,16
+Ashfall,,85,,14,30,59,88,105,123,138,150,167,192,213
+Asthma index,,85,,46,136,202,266,347,409,462,511,560,602,646
+Astronomical twilight,,85,,,,,2,3,3,4,5,6,6,6
+Atlantic low,,85,,,1,1,1,1,1,1,1,1,1,1
+Atlantic Niño,,85,,,1,1,1,1,2,2,2,2,3,3
+Atlantic ridge,,85,,,,,,1,1,1,1,1,1,1
+Atmospheric circulation pattern,,85,,1,5,6,6,7,7,7,8,8,8,9
+Atmospheric ducting,,85,,,,,,,,,,,,
+Atmospheric river,,60,,81,212,311,403,502,577,633,686,738,779,828
+Atmospheric stability,,85,,5,15,20,26,31,34,40,46,49,50,51
+Aurora,,60,,257,596,863,1140,1375,1570,1763,1944,2130,2343,2546
+Austru,,85,,,,,,,,,,,,
+Autan,,85,,,,,,,,,1,1,2,2
+Autumn onset,,85,,,,,,,,,,,,
+Autumn rain,,85,,2,3,4,5,6,7,9,9,11,12,14
+Avalanche danger,,60,,204,478,709,944,1159,1349,1553,1727,1928,2131,2329
+Avalanche size,,85,,1,2,3,5,5,7,8,10,13,16,17
+Azyab,,85,,,,,,,,,,,,
+Backdoor cold front,,85,,,,,,,,,,,,
+Bahorok wind,,85,,,,,,,,,,,,
+Balloon flying conditions,,85,,1,3,5,6,6,6,6,6,6,6,8
+Bar conditions,,85,,,,,,1,1,1,1,1,1,2
+Barat,,85,,,,,,,,,,,,1
+Barguzin,,85,,,,,,,,,,,,
+Baroclinic zone,,85,,,,,,,,,,2,3,3
+Barrier jet,,85,,,,,,,,,,,,
+Bartlett high,,85,,,,,,,,,,,,
+Bayamo,,85,,,,,,,,,,,1,1
+Beach and pool index,,60,,7,13,24,29,36,44,46,51,57,61,67
+Beach water quality,,85,,5,8,11,14,19,21,24,25,25,27,30
+Beast from the East,,85,,,,,,,,,1,3,5,7
+Bee activity index,,85,,8,17,21,28,31,34,38,42,44,49,51
+Beech pollen,,85,,,,1,1,1,1,1,1,1,2,2
+Beer index,,85,,2,5,9,14,17,17,19,21,25,26,27
+Belat,,85,,,1,1,1,1,1,1,2,2,2,2
+Belg,,85,,,,,,,,2,2,2,2,3
+Bent-back front,,85,,,,,,,,,,,,
+Benzene,,85,,,,,,,,,,,1,1
+Berg wind,,85,,1,1,1,3,4,5,7,7,8,9,9
+Bermuda High,,85,,,,,,,,,1,1,1,1
+Bicycling index,,85,,,2,2,3,4,8,8,11,11,14,15
+Biometeorological forecast,,85,,,,1,2,2,3,4,4,5,7,11
+Birch pollen,,85,,4,7,10,14,19,22,24,25,28,35,37
+Bird migration,,85,,52,121,173,225,279,326,355,398,439,478,512
+Biscay low,,85,,,,,,,,,,,,
+Bise,,85,,,,1,2,2,4,5,5,5,5,7
+Black carbon,,85,,17,28,35,39,43,50,56,63,66,70,72
+Black globe temperature,,85,,,,,,,,,,,,
+Black ice,,60,,135,286,410,514,628,725,820,917,1026,1113,1224
+Black nor'easter,,85,,,,,,,,,,,,
+Black rot,,85,,1,1,1,1,1,1,1,1,2,2,4
+Black south-easter,,85,,,,,,,2,2,2,2,2,2
+Blackberry winter,,85,,,,,,,,,,,,
+Blizzard,,30,,228,532,809,1042,1288,1517,1729,1955,2226,2502,2812
+Blocking high,,85,,4,6,8,9,9,11,15,18,18,20,21
+Blood rain,,85,,35,89,136,177,211,254,289,334,371,405,442
+Blood sugar index,,85,,,1,2,2,2,2,3,3,3,3,4
+Blowing dust,,85,,2,4,7,8,11,15,18,19,20,21,23
+Blowing snow,,60,,2,4,6,9,9,11,12,12,13,14,16
+Blue sky forecast,,85,,15,39,64,84,99,117,124,142,149,164,173
+Bochorno,,85,,,,,,,,,,,,
+Bolivian High,,85,,,,,,,,,,,,
+Bomb cyclone,,60,,64,136,203,251,298,342,387,428,472,511,551
+Bora,,85,,3,6,11,12,19,21,25,30,36,39,44
+Boreal summer intraseasonal oscillation,,85,,,,,,,,,,,,
+Borneo vortex,,85,,,,,,,,,,,,
+Botrytis risk,,85,,,,,,,,,,,,
+Bow echo,,85,,,,1,1,1,1,2,2,2,2,2
+Break monsoon,,85,,,,,,,1,1,1,1,1,1
+Brickfielder,,85,,,,,,,,,,,,
+Brightness temperature,,85,,,,,,,,,,1,1,1
+Brisote,,85,,,,,,,,,,,,
+Brookings effect,,85,,,,,,,,1,1,1,2,2
+Brown rot,,85,,,,,,,,,,,,
+Brubu wind,,85,,,,,,,,,,,,
+Brüscha,,85,,,,,,,,,,,,
+Buildup Index,,85,,,,1,1,1,3,3,3,3,4,4
+Bulk Richardson number,,85,,,,,,,,,,,,
+Buoyancy/shear ratio,,85,,,,,,,,,,,,
+Buran,,85,,,,1,5,6,6,6,6,7,8,9
+Burin,,85,,,,,,,,,,,,
+Burle,,85,,,,,,,,,,,,
+Burning Index,,85,,1,3,9,10,17,19,23,26,28,32,35
+Böhm wind,,85,,,,,,,,,,,,
+Cabbage maggot,,85,,,,,,,,,,,,
+Calima,,85,,7,16,23,28,31,38,41,49,61,70,77
+Camanchaca,,85,,,,,,,,,,,,
+Campfire index,,85,,1,3,4,5,5,7,7,7,9,10,12
+Canterbury nor'wester,,85,,1,1,1,3,3,3,3,3,3,3,3
+Canyon winds,,85,,,1,1,2,2,2,2,3,3,3,3
+Canícula,,85,,1,1,1,1,1,1,2,2,2,3,3
+CAPE (convective available potential energy),,85,,50,105,151,190,236,271,300,323,356,376,408
+Cape Doctor,,85,,,,1,1,1,4,5,6,7,7,7
+Cape Verde hurricane,,85,,,,,,,,,,,,
+Car wash index,,85,,5,7,7,12,13,16,20,20,25,27,29
+Carbon dioxide,,85,,50,124,197,277,329,412,479,537,599,655,740
+Carbon monoxide,,85,,24,59,93,121,136,155,169,184,205,217,230
+Caribbean low-level jet,,85,,,,,,,,,,,,
+Catalina eddy,,85,,,2,2,2,2,2,2,2,2,2,2
+Cattle heat load index,,85,,,,,,,,,,,,
+Cattle heat stress,,85,,,,,,1,1,1,1,1,1,1
+CAVOK,,85,,1,1,1,2,2,3,3,3,3,3,3
+Cedar pollen,,85,,,3,7,9,15,17,17,18,18,19,20
+Central American Gyre,,85,,,,,,,,,,1,1,1
+Cercospora leaf spot,,85,,,,,,,,,,,,
+Cers,,85,,,,,,,2,2,2,2,2,2
+Chance of cloud-free summits,,85,,,,,,,,,,1,1,1
+Chance of precipitation,,30,,567,1245,1847,2414,2890,3395,3861,4315,4813,5272,5777
+Chandler Burning Index,,85,,,,,,,,,,,,
+Changeable weather,,85,,,1,2,2,2,2,2,2,3,6,9
+Chenopod pollen,,85,,,,1,1,1,1,1,1,1,1,1
+Chergui,,85,,,,,,,,,,,,
+Cherry blossom bloom,,85,,5,13,20,25,30,32,36,37,42,48,51
+Chestnut pollen,,85,,,,,,,,,,,,
+Chill hours,,85,,,2,4,4,5,6,7,7,7,7,8
+Chinook,,60,,23,60,75,85,104,120,136,146,148,154,158
+Chiperoni,,85,,,,,,,,,,,,
+Chortiatis,,85,,,,,,,,,,,,
+Christmas thaw,,85,,,,,,,,,,1,1,1
+Christmas winds,,85,,,4,5,5,5,5,5,5,5,5,5
+Chubasco,,85,,,,,1,1,4,6,6,6,7,8
+Cierzo,,85,,,,,,,,,,,1,2
+Clear skies,,30,,40,104,145,194,226,259,282,317,349,382,420
+Clear-air turbulence,,85,,42,94,139,185,222,252,282,312,356,398,421
+Clear-sky radiation,,85,,,,,1,1,1,1,1,1,1,2
+Climatic water balance,,85,,,,,,,,,,,,
+Climbing risk index,,85,,,1,1,1,1,1,2,2,2,2,2
+Closed low,,85,,,,,,,,,,,,
+Clothing index,,85,,47,104,167,227,272,304,339,380,433,476,517
+Cloud band,,85,,1,1,2,3,3,3,3,3,3,3,4
+Cloud base,,85,,55,105,156,206,232,268,292,315,360,387,424
+Cloud ceiling,,85,,25,59,85,110,129,153,168,181,191,208,217
+Cloud cluster,,85,,,2,2,5,7,8,9,9,10,11,11
+Cloud cover,,10,,940,2048,3002,3948,4784,5607,6369,7175,7996,8774,9675
+Cloud formation,,60,,,,24,82,130,194,257,303,362,418,475
+Cloud liquid water,,85,,,1,2,3,4,4,5,6,6,9,11
+Cloud movement,,60,,,,11,54,100,140,170,212,254,295,343
+Cloud opacity,,85,,3,6,10,14,15,18,20,23,24,25,27
+Cloud streets,,85,,,,,,,,,,,,
+Cloud thickness,,85,,,,1,8,10,13,18,22,28,33,41
+Cloud tops,,85,,2,2,7,10,13,15,18,19,20,22,23
+Cloud type,,60,,,,33,142,237,357,448,553,628,735,821
+Coastal El Niño,,85,,1,3,6,13,18,19,23,24,25,27,29
+Coastal erosion,,85,,64,138,202,256,313,362,406,452,495,533,568
+Coastal flood,,60,,38,71,109,138,163,191,218,245,268,275,291
+Coastal front,,85,,,,1,2,3,3,3,3,5,5,5
+Coastal low,,85,,1,2,2,2,3,4,7,8,10,11,12
+Cockeyed bob,,85,,,,2,2,2,2,2,2,2,2,2
+Col,,85,,4,4,8,9,12,13,13,15,17,18,20
+Cold,,30,,49,117,155,207,255,306,351,394,435,488,536
+Cold air advection,,85,,1,3,3,3,4,4,5,5,5,7,7
+Cold air aloft,,85,,,,,,,,,,,,
+Cold and flu index,,85,,22,44,52,64,78,85,93,100,104,110,121
+Cold day,,85,,5,8,13,16,20,23,26,30,34,38,43
+Cold dew wind (hanlu feng),,85,,,1,1,1,1,1,1,1,1,1,1
+Cold front,,60,,308,696,1007,1295,1568,1797,2001,2197,2379,2559,2724
+Cold pool,,85,,,,,,,,,,,,
+Cold snap,,60,,11,25,45,57,65,81,95,113,129,137,149
+Cold stress,,85,,1,1,1,1,1,1,1,1,1,1,1
+Cold vortex,,85,,1,1,1,1,1,2,2,2,3,3,4
+Cold-air damming,,85,,1,1,2,3,3,3,4,4,5,7,7
+Colorado low,,85,,,1,1,2,3,3,3,3,3,3,3
+Comfort index,,85,,,,2,2,2,3,4,7,8,8,8
+Composite weather variable,,85,,,,,,,,,,,,
+Composting index,,85,,,,,,,,,,,,
+Conductor galloping,,85,,,,,,,,,,,,
+Cone of uncertainty,,60,,15,31,35,45,53,56,58,66,73,79,81
+Construction index,,85,,1,1,1,1,1,1,1,2,2,2,2
+Continuous Haines Index,,85,,2,3,5,6,6,13,14,14,15,16,16
+Continuous overcast rain,,85,,,,,,,,,,1,2,3
+Contrails,,85,,1,3,6,7,7,9,9,11,11,11,13
+Convection,,85,,11,23,35,48,53,66,73,87,96,99,107
+Convective debris,,85,,,,,,,,,,,,
+Convective inhibition,,85,,6,9,21,26,35,38,39,40,42,46,49
+Convective temperature,,85,,,,,,,,,,,,
+Convective turbulence,,85,,,,,1,1,1,1,1,1,1,1
+Convectively coupled Kelvin wave,,85,,,1,1,2,2,2,2,2,3,3,3
+Convergence line,,85,,,,,,,,,,,,
+Convergence zone,,85,,3,5,7,8,9,9,12,13,16,18,19
+Cool change,,85,,1,5,7,7,11,14,15,16,16,20,21
+Cool night index,,85,,,,,,,,,,,,
+Cooling degree days,,85,,,,1,2,3,4,5,5,5,5,5
+Cooling trend,,60,,1,2,2,2,3,3,3,5,5,5,5
+COPD index,,85,,,,,,,,,,,,1
+Coral bleaching heat stress,,85,,,2,3,4,6,8,9,9,9,9,10
+Cordonazo,,85,,,,,,,,,,,1,1
+Cornices,,85,,,,,,,1,1,1,1,1,1
+Coromuel,,85,,,,,,,,,,,,
+Coronal hole high speed stream,,85,,1,1,3,6,6,6,6,7,8,8,9
+Coronal mass ejection,,85,,3,14,22,32,42,46,54,60,63,69,78
+Cottonwood pollen,,85,,,,,,,,,,,,1
+Craven-Brooks significant severe parameter,,85,,,,,,,,,,,,
+Critical rainfall probability,,85,,,1,1,1,1,1,1,1,1,1,1
+Crivăț,,85,,,,,,,,,,,,
+Crop heat stress,,85,,1,1,1,1,1,2,2,4,5,5,5
+Crosswind,,85,,12,27,39,50,58,69,78,85,95,108,117
+Cumulonimbus,,60,,77,175,252,326,380,457,507,566,622,661,711
+Cut-off high,,85,,,,,1,1,1,1,1,1,1,1
+Cut-off low,,85,,,3,5,9,12,16,22,30,40,50,68
+CWASP,,85,,,,,,,,,,,,
+Cyclogenesis,,85,,,1,3,3,4,5,5,7,10,12,13
+Cyclone,,60,,594,1364,2030,2703,3275,3907,4492,5100,5793,6432,7086
+Cyclonic circulation,,85,,,,,,,,,,,,
+Cypress pine pollen,,85,,,,,,,,,,,,
+Cypress pollen,,85,,,,,1,1,1,1,1,1,1,1
+Cyprus low,,85,,,,,,,,,,,,
+D-region absorption,,85,,,,,,,,,,,,
+Daily Severity Rating,,85,,,,,,,,,,,,
+Daisy pollen,,85,,1,1,1,1,1,1,1,1,2,2,2
+Damaging winds,,60,,6,12,19,25,32,35,45,46,50,52,54
+Dashi wind,,85,,,,,,,,,,,,
+Dating index,,85,,,,,,,,,,1,1,1
+Davis stability index,,85,,,,,,,,,,,,
+Day length,,60,,55,121,171,220,260,302,353,389,427,467,526
+Debris flow,,85,,1,7,9,12,12,13,14,14,16,16,16
+Deep depression,,85,,,,,,1,1,5,5,5,5,5
+Deep persistent slab,,85,,,,,,,,,,,,
+Deformation band,,85,,,,,,,,,,,,
+Delta breeze,,85,,,1,2,2,2,2,2,2,2,2,3
+Delta T,,85,,1,3,5,7,8,9,12,13,13,16,17
+Dendritic growth zone,,85,,,,,,,,,,,,
+Density altitude,,85,,12,25,33,46,57,66,75,81,87,95,102
+Denver cyclone,,85,,,,,,,,,,,,
+Derecho,,60,,58,147,205,271,329,368,393,428,453,471,487
+Derecho composite parameter,,85,,,,,,,,,,,,
+Desert depression,,85,,,,,,,,,,,,
+Dew,,60,,486,1060,1540,1955,2339,2731,3058,3345,3645,3919,4216
+Dew point,,60,,1498,3314,4801,6145,7257,8288,9262,10100,10871,11570,12203
+Diablo winds,,85,,1,1,1,2,3,3,4,4,5,6,6
+Discomfort index,,85,,3,3,5,5,6,8,8,9,11,12,15
+Dissolved oxygen,,85,,,,,,,,,,,,
+Diurnal temperature range,,85,,4,7,11,19,23,25,30,31,35,39,46
+Dock pollen,,85,,,,,,,,,,,2,2
+Dodge tide,,85,,,,,1,1,1,1,1,1,1,1
+Dog walking comfort,,85,,,,1,3,3,8,12,16,20,20,20
+Dogwood winter,,85,,,,,,,,,,,,
+Downburst,,85,,8,19,23,27,28,32,35,37,38,40,44
+Downdraft CAPE,,85,,1,1,1,1,1,1,1,1,1,1,2
+Downslope winds,,85,,,,,,,,,,,,
+Downy mildew,,85,,,,,,,,,,,,
+Dragon boat water,,85,,,,,,,,,,,,
+Drifting snow,,60,,17,32,44,64,76,93,108,121,130,137,144
+Driving index,,85,,,,,,,,,,,,
+Drizzle,,30,,51,111,170,220,254,315,350,406,458,521,580
+Drone flying conditions,,85,,,1,2,2,2,3,3,3,3,3,3
+Drought,,30,,334,780,1198,1578,1895,2256,2595,2899,3232,3583,3939
+Drought Code,,85,,1,1,1,1,2,2,2,2,3,3,3
+Dry air,,85,,115,261,392,490,578,674,769,851,923,1014,1104
+Dry cold front,,85,,,4,5,6,7,7,7,7,7,7,8
+Dry deposition,,85,,,,,,,,,,,,
+Dry lightning,,85,,4,9,18,26,37,48,55,64,70,76,85
+Dry season,,85,,4,12,16,25,27,33,36,42,46,53,55
+Dry skin index,,85,,,3,5,9,9,13,14,15,18,19,21
+Dry slot,,85,,1,1,1,1,1,1,2,2,2,2,2
+Dry spell,,60,,13,22,32,48,60,67,74,83,93,101,115
+Dry weather,,60,,36,102,151,199,234,271,315,346,388,427,471
+Dry-hot wind,,85,,,,,,,,1,1,1,1,1
+Drying conditions,,85,,,1,2,2,5,6,6,6,7,7,7
+Dryline,,85,,,4,6,11,11,13,14,18,20,23,23
+Dst index,,85,,,,,,,,,1,1,1,1
+Duff Moisture Code,,85,,,1,1,1,1,1,1,1,1,1,1
+Dunkelflaute,,85,,,,,,,3,3,4,5,5,5
+Duration of tropical-storm-force winds,,85,,2,5,7,10,11,12,14,14,17,19,19
+Dust,,60,,253,542,809,1066,1287,1510,1708,1892,2073,2235,2408
+Dust and dander,,85,,8,18,24,26,28,30,37,40,43,46,50
+Dust deposition,,85,,,,,,,,1,2,2,2,2
+Dust storm,,60,,625,1328,1924,2527,3083,3644,4124,4583,5072,5557,6105
+Dust whirls,,60,,54,113,163,214,247,291,334,379,417,465,511
+Dzud,,85,,2,2,4,5,6,6,8,8,8,9,9
+Early blight,,85,,,,,,,,,,,,
+East Atlantic pattern,,85,,,,,,,,,,,,
+East coast low,,85,,3,11,15,25,30,34,36,40,45,52,55
+East coast trough,,85,,,,,,,,,,,,
+East Pacific Oscillation,,85,,,,,,,,1,1,1,1,1
+Easterlies,,85,,13,26,41,50,61,71,80,88,101,107,111
+Ebb current,,85,,6,18,25,30,31,35,40,40,44,44,47
+Ebe,,85,,,,,,,,,,,,
+Effective inflow layer,,85,,,,,,,,,,,,
+Eisheiligen,,85,,,,,,,,,,,,
+El Niño,,60,,990,2299,3387,4460,5358,6247,7011,7703,8371,9059,9751
+Electron flux,,85,,,1,1,1,1,1,1,1,1,2,2
+Elephanta,,85,,,,,1,1,1,1,2,2,2,2
+Elm pollen,,85,,,,,,,,,1,1,1,1
+Elvegust,,85,,,,,,,,,,,,
+Energy helicity index,,85,,,,,,,,1,1,1,1,1
+Energy Release Component,,85,,,,,,,,,,,,
+Enhanced stretching potential,,85,,,,,1,1,1,1,1,1,1,1
+ENSO-neutral,,85,,15,26,28,38,42,49,55,61,74,76,87
+Entrée maritime,,85,,,,,,,,,,,,
+Equatorial Rossby wave,,85,,,1,1,1,1,1,1,1,1,1,1
+Equilibrium level,,85,,,,,,1,1,1,1,1,1,1
+Equilibrium moisture content,,85,,,,,,,,,,,1,1
+Equivalent potential temperature,,85,,,1,1,1,1,1,1,1,1,1,1
+Etesian winds,,85,,,,,1,1,2,3,3,3,3,3
+Evaporation,,60,,28,61,83,111,140,168,184,206,232,246,261
+Evaporation fog,,85,,1,1,1,2,2,2,2,3,3,3,3
+Evaporative Demand Drought Index,,85,,,,,,,,,,,,
+Evapotranspiration,,85,,30,55,76,105,117,137,154,168,185,197,209
+Excess heat factor,,85,,,1,1,2,2,2,2,2,2,2,2
+Exercise index,,85,,,1,1,1,1,1,1,1,1,1,1
+Extratropical cyclone,,85,,2,8,13,15,17,21,25,26,29,31,33
+Extratropical transition,,85,,,,,,1,1,1,1,1,1,1
+Extreme cold,,60,,5,12,18,23,26,29,33,36,41,43,45
+Extreme Forecast Index,,85,,1,2,3,3,3,3,3,3,4,6,6
+Extremely severe cyclonic storm,,85,,,,,,,,,,,,
+Eye,,85,,47,110,151,212,271,323,370,401,443,478,514
+Eyewall replacement cycle,,85,,1,2,3,3,3,5,5,5,5,5,5
+Fall foliage,,60,,4,10,16,20,22,25,28,30,34,38,40
+Falling iguanas,,85,,,,1,11,26,41,49,59,64,69,78
+False spring,,85,,,,,,,,,,,,
+Feels-like temperature,,30,,1006,2179,3185,4197,5092,6021,6884,7686,8515,9316,10145
+Field conditions,,85,,5,9,14,22,28,30,33,42,46,49,57
+Fine Fuel Moisture Code,,85,,,1,1,1,1,1,1,1,2,2,2
+Fine particulate matter (PM2.5),,60,,77,158,235,322,401,472,532,578,637,693,738
+Fire behaviour,,85,,4,11,15,25,30,36,43,43,48,53,57
+Fire Behaviour Index,,85,,,,,,,,,,,,
+Fire blight,,85,,1,1,1,1,1,1,1,1,1,1,1
+Fire danger,,60,,649,1492,2118,2759,3324,3865,4329,4796,5263,5717,6194
+Fire Load Index,,85,,,,,,,,,,,,
+Fire Potential Index,,85,,,1,4,5,7,7,9,9,9,9,9
+Fire type,,85,,,1,2,2,2,2,2,2,2,3,3
+Fire Weather Index,,85,,1,1,1,2,2,4,5,5,5,6,7
+Fire weather season severity,,85,,,,,,,,,,,,
+Fire whirl,,85,,57,126,230,387,523,642,764,886,988,1102,1236
+First frost,,60,,3,6,7,11,13,14,16,18,20,22,23
+Fishing index,,85,,55,106,142,183,212,235,260,288,313,336,359
+Flame height,,85,,,,,,,,,,,,1
+Flash drought,,85,,1,1,3,4,4,6,6,7,7,9,9
+Flash flood,,60,,196,450,675,897,1068,1246,1430,1579,1748,1881,2014
+Flash flood guidance,,85,,2,2,2,2,2,2,2,2,2,2,4
+Flash freeze,,60,,2,7,9,14,17,22,23,28,28,31,32
+Flight category,,85,,1,4,9,13,15,20,22,22,24,24,24
+Flight delays,,60,,8,15,22,31,42,51,60,65,73,82,93
+Floe size,,85,,1,3,4,8,11,13,17,18,21,24,30
+Flood,,30,,526,1200,1749,2261,2724,3203,3670,4177,4674,5187,5694
+Flood crest,,60,,2,7,14,15,17,20,21,23,23,23,23
+Flood inundation,,85,,2,8,16,31,37,46,55,60,65,71,76
+Flood return period,,85,,,,1,2,2,4,4,4,4,4,4
+Flood stage,,60,,20,48,65,85,97,109,125,142,159,181,192
+Flurries,,60,,46,115,172,203,237,265,294,319,342,364,394
+Flying travel index,,85,,,,,,3,4,4,5,6,6,7
+Foehn,,85,,1,3,4,7,9,14,19,27,34,39,43
+Fog,,30,,663,1438,2116,2743,3347,3964,4569,5144,5790,6476,7220
+Fog clearing time,,85,,,3,4,4,4,4,4,5,6,6,6
+Fog top,,85,,,,,1,1,1,1,1,2,2,3
+Foliar moisture content,,85,,,,,,,,,,,,
+Food poisoning index,,85,,,,1,1,1,1,1,1,1,1,1
+Forest Fire Danger Index,,85,,1,1,1,2,2,3,3,4,4,4,4
+Forest fuel dryness factor,,85,,,,,,,,1,1,2,3,3
+Formaldehyde,,85,,1,1,1,3,3,4,4,5,5,5,6
+Fosberg Fire Weather Index,,85,,,,,,,,,,3,3,3
+Four Corners high,,85,,,,,,,,,,,,
+Fraser outflow,,85,,,,,,,,,,,,
+Freeze,,60,,43,93,127,163,196,226,256,284,317,364,410
+Freeze-thaw cycles,,85,,,,,,2,2,2,2,2,2,2
+Freeze-up,,85,,1,3,4,6,6,7,8,8,9,9,11
+Freezing degree days,,85,,,,,,,,,,,,
+Freezing drizzle,,60,,1,3,5,9,11,15,19,20,23,25,29
+Freezing fog,,60,,12,18,26,43,45,52,59,64,78,87,104
+Freezing level,,85,,12,22,36,53,70,76,88,94,104,116,129
+Freezing rain,,30,,134,324,450,582,706,825,943,1036,1121,1213,1330
+Freezing spray,,85,,,1,1,2,3,4,4,4,4,4,4
+Fremantle Doctor,,85,,1,1,1,1,1,1,1,1,1,1,1
+Frequency of optimum traffic,,85,,1,1,1,1,1,1,1,1,3,3,4
+Friagem,,85,,,,,,,,,,,,
+Frogeye leaf spot,,85,,,,,,,,,,,,1
+Frontal wave,,85,,,2,2,2,2,2,2,3,3,3,3
+Frontogenesis,,85,,,,,1,1,1,1,2,2,2,2
+Frost,,30,,121,276,405,542,653,763,884,1004,1140,1269,1405
+Frost days,,85,,1,1,2,2,2,2,3,3,5,5,5
+Frost depth,,85,,,2,3,4,8,9,10,10,12,12,13
+Frost quake,,85,,2,3,3,7,10,10,12,14,15,16,17
+Frost-free days,,85,,1,1,1,1,1,1,1,1,1,1,1
+Frostbite risk,,60,,7,25,34,43,51,58,63,70,73,79,86
+Fuel economy index,,85,,,,,1,1,1,1,1,1,1,1
+Fuel moisture,,85,,3,12,19,24,31,38,42,50,57,62,66
+Fujiwhara effect,,85,,,2,2,6,6,11,11,11,12,13,13
+Funnel cloud,,60,,6,19,30,33,41,46,55,57,58,59,63
+Fusarium head blight risk,,85,,,,,,,,,,,,
+Futon drying index,,85,,,,,,,,,,,,
+Gale,,60,,99,238,374,474,559,660,756,861,976,1079,1186
+Galerna,,85,,,,,,,,,,,,1
+Gap winds,,85,,,,,2,4,4,4,4,5,6,7
+Gardening weather,,85,,1,1,4,14,19,24,31,37,43,45,47
+Garua,,85,,1,1,1,1,1,1,1,1,1,1,1
+Gending wind,,85,,,,,,,,,,,,
+Genoa low,,85,,,,,,,,,,,,
+Geomagnetic activity,,85,,5,5,10,16,19,21,23,26,29,32,35
+Geomagnetic storm,,60,,56,128,182,243,287,338,380,437,499,535,585
+Geomagnetic sudden impulse,,85,,,,1,2,2,2,2,2,2,2,2
+Geopotential height,,85,,60,126,166,171,174,178,181,182,184,187,189
+Geostrophic wind,,85,,1,1,5,6,6,6,6,6,7,7,8
+Ghibli,,85,,1,1,1,1,1,1,1,1,2,2,2
+Giant hail,,85,,10,14,22,30,42,49,53,61,65,73,77
+Gilavar,,85,,,,,,,,,,,,
+Giorni della merla,,85,,,,,,,,,,,,
+Glacial lake outburst flood,,85,,,2,4,8,11,11,13,17,19,19,21
+Glacier melt,,85,,6,19,25,30,31,36,42,48,56,60,63
+Glide avalanche,,85,,,,,,,,,,,,
+Global average temperature,,85,,,4,4,4,5,5,7,8,8,9,10
+Glyoxal,,85,,,,,,,,,,,,
+GNSS disruption,,85,,,1,2,2,2,2,2,2,3,3,3
+Golf index,,85,,18,30,51,78,93,109,120,129,139,148,163
+Grass curing,,85,,1,1,1,1,1,1,1,1,2,2,2
+Grass growth,,85,,4,12,19,25,29,38,44,46,52,57,61
+Grass pollen,,60,,50,123,167,202,231,284,329,366,401,423,460
+Grassland fire danger index,,85,,,,,1,1,2,2,3,3,3,3
+Grassland temperature sum,,85,,1,2,6,7,8,8,9,10,11,13,13
+Graupel,,85,,44,98,139,192,240,274,306,334,371,399,430
+Graupel accumulation,,85,,,,,2,2,3,4,4,4,4,4
+Gravity wave,,85,,1,3,3,3,5,7,9,10,10,12,12
+Gray leaf spot,,85,,,,,,,,,,,,
+Great Basin high,,85,,,,,,,,,,,,
+Greenhouse snow damage risk,,85,,,,,,,,,,,,
+Greenland block,,85,,,,,,,,,,,,
+Gregale,,85,,,,,,,,,,,,
+Ground blizzard,,85,,,,,,,,1,1,2,2,2
+Ground fog,,85,,1,2,5,5,7,7,7,7,7,8,8
+Ground frost,,60,,2,2,3,3,3,4,5,6,6,9,12
+Ground magnetic perturbation,,85,,,,1,1,1,1,1,1,1,1,1
+Groundwater flooding,,85,,1,2,2,3,4,4,4,4,4,4,4
+Groundwater level,,85,,19,37,49,60,69,77,91,96,103,107,117
+Growing degree days,,85,,,1,2,7,8,8,8,11,11,14,16
+Growing season,,60,,,2,3,4,4,4,5,8,8,8,8
+Growing Season Index,,85,,,,,,,,,,,,
+Guerrilla rainstorm,,85,,,1,1,1,1,1,1,1,2,2,2
+Gulf low,,85,,,,,,,1,1,1,1,1,1
+Gulf of Alaska low,,85,,2,3,3,3,3,3,3,3,3,3,3
+Gulf surge,,85,,,,,,,,,,,,1
+Gully winds,,85,,,,,,,,,,,2,2
+Gust front,,85,,2,2,4,4,5,5,5,6,7,7,7
+Gustnado,,85,,1,1,1,1,1,1,1,2,2,2,3
+Gusts,,30,,419,859,1257,1597,1912,2240,2534,2771,3050,3329,3589
+Guti,,85,,,,,,,,,,,,
+Gálvez-Davison index,,85,,,,,,,,,,,,1
+Günbatısı,,85,,,,,,,,,,,,
+Gündoğusu,,85,,,,,,,,,,,,
+Haboob,,60,,93,193,279,356,437,502,564,615,681,738,781
+Hackberry pollen,,85,,,,,,,,,,,,
+Hagaa,,85,,,,,,,,,,,,
+Hail,,30,,3292,7261,10514,13708,16510,19370,22008,24505,27106,29618,32321
+Hail accumulation,,60,,,,9,26,48,62,75,83,93,106,122
+Hail rate,,85,,,,,3,7,12,15,21,25,25,27
+Hail size,,85,,159,360,532,676,794,880,973,1057,1134,1194,1274
+Haines index,,85,,1,5,9,11,13,15,15,20,25,29,31
+Hair frizz index,,85,,3,20,30,38,46,51,59,73,80,86,96
+Hairdressing index,,85,,,,,,,,,,,,
+Haize hegoa,,85,,,,,,,,,,,,
+Halny,,85,,,,,,,,,,,1,3
+Hard freeze,,60,,,,1,1,1,1,1,1,1,1,1
+Harmattan,,85,,,1,3,3,4,6,6,8,9,9,10
+Harmful algal bloom,,85,,1,10,19,27,33,40,45,46,49,54,58
+Haru ichiban,,85,,,,,,,,,,,,
+Hatteras low,,85,,,,,,,,,,,,
+Haze,,60,,259,633,924,1200,1455,1708,1939,2159,2395,2594,2780
+Hazel pollen,,85,,3,5,7,8,10,11,14,16,21,25,30
+Head fire intensity,,85,,1,1,1,1,1,1,1,2,2,2,3
+Headwind,,85,,18,35,44,50,56,69,78,82,87,91,97
+Heart health index,,85,,2,3,4,4,4,4,4,4,4,4,4
+Heat,,30,,201,478,685,889,1059,1258,1479,1643,1814,1981,2191
+Heat burst,,85,,3,7,9,12,17,21,24,26,31,36,37
+Heat dome,,60,,4,8,12,14,17,18,20,25,29,34,41
+Heat flux,,85,,,,,,,,,1,3,4,6
+Heat index,,60,,129,297,431,545,667,757,860,942,1015,1080,1138
+Heat plume,,85,,,,,,,,,,,,1
+Heat shock risk,,85,,,1,1,1,1,1,1,1,1,1,1
+Heat wave,,30,,269,592,882,1151,1430,1694,1950,2185,2437,2683,2937
+Heat-related mortality,,85,,,,,,,,,,,,1
+Heating and cooling need,,85,,,,,,1,2,2,2,3,3,5
+Heating degree days,,85,,3,5,9,11,12,12,13,13,16,17,18
+HeatRisk,,85,,2,4,5,6,7,8,9,11,12,12,13
+Heatstroke index,,85,,33,63,98,136,170,198,226,256,279,300,313
+Heavy rain,,60,,85,179,255,351,420,483,567,632,709,793,898
+Heavy snow,,60,,11,19,27,38,47,58,71,80,97,106,120
+Hector the Convector,,85,,,,,,,,,,,1,1
+Helm wind,,85,,,,,,,,,,,,
+Hemispheric power,,85,,1,2,3,5,6,6,6,6,6,9,10
+HF radio blackout,,85,,,,1,1,1,1,4,4,4,4,4
+HF radio propagation,,85,,,,,,,,,,1,1,1
+Hickory pollen,,85,,,,,,,,,,,,
+High cloud,,60,,,1,2,2,3,3,4,5,8,8,9
+High pressure,,60,,74,174,266,363,450,576,690,786,924,1113,1308
+High temperature,,30,,42,105,146,188,230,262,289,327,373,416,454
+High winds,,60,,56,144,224,294,355,408,459,504,565,634,693
+Hijikawa arashi,,85,,,,,,,,,,,,
+Hiking index,,85,,7,13,15,16,18,19,20,22,23,24,24
+Hira hakko,,85,,,,,,,,,,,,
+Hiroto kaze,,85,,,,,,,,,,,,
+Hoar frost,,60,,4,6,11,17,19,22,28,30,37,40,46
+Home energy efficiency,,85,,,,,,,,,,,,
+Hornbeam pollen,,85,,,,,,,,,,,,
+Hot pot index,,85,,,1,1,1,1,1,1,1,1,1,1
+Hot-Dry-Windy Index,,85,,,,,,,,,,,,
+Hotspot,,85,,1,5,6,8,11,12,13,17,19,20,24
+Hours of precipitation,,85,,24,49,68,99,111,129,143,160,173,191,209
+Hp30 index,,85,,1,1,1,1,1,1,1,1,1,3,3
+Hudson Bay low,,85,,,,,,,,,,,,
+Huglin index,,85,,,,,,,,,,,,
+Human-caused fire occurrence index,,85,,,,,,,,,,,,
+Humidex,,85,,62,146,195,253,295,329,371,398,420,446,464
+Humidity,,10,,4772,10937,16601,22034,26888,31800,36532,41239,46158,51080,56220
+Hunting index,,85,,,,1,1,2,2,2,3,3,4,5
+Hurricane,,10,,1759,3954,5941,7778,9533,11277,12913,14554,16340,18206,20158
+Hurricane category,,60,,77,178,271,353,426,485,549,597,648,689,725
+Hurricane force winds,,60,,21,57,82,99,117,142,163,196,232,272,332
+Hurricane season outlook,,60,,4,14,24,32,39,51,56,66,71,74,81
+Hurricane Severity Index,,85,,4,6,8,8,8,9,10,11,14,15,15
+Hydrangea forecast,,85,,,,,,,,,,,,
+Hypothermia risk,,85,,2,3,4,6,11,11,12,15,16,19,20
+Iberian low,,85,,,,,,,,,,,,
+Ice,,60,,121,292,435,561,720,852,965,1111,1288,1475,1645
+Ice accumulation,,60,,28,57,82,99,108,117,122,133,139,143,152
+Ice breakup,,85,,3,9,13,20,24,32,38,39,47,48,56
+Ice cream index,,85,,10,16,21,24,30,37,44,46,48,50,51
+Ice crystals,,85,,3,9,15,22,25,26,30,36,38,41,45
+Ice days,,85,,,,1,3,3,4,4,4,4,4,4
+Ice drift,,85,,1,1,3,3,3,3,3,3,4,5,5
+Ice fall,,85,,1,9,16,18,21,25,30,35,40,40,44
+Ice fog,,60,,3,5,6,6,9,10,11,11,12,13,13
+Ice jam,,85,,1,1,1,1,1,1,1,2,2,2,2
+Ice pressure,,85,,,1,2,3,3,3,3,3,3,3,4
+Ice shove,,85,,1,5,7,11,13,13,14,14,18,19,20
+Ice storm,,60,,45,75,103,128,157,178,204,224,242,261,279
+Iceberg,,60,,8,14,26,29,32,39,42,44,51,53,57
+Iced coffee index,,85,,,,,,,,1,1,1,1,1
+Icelandic Low,,85,,,,,,,,,,,,
+Icing,,85,,10,27,38,53,64,79,89,98,108,117,134
+Icy roads,,60,,47,106,145,196,249,316,371,436,492,575,662
+Ignition Component,,85,,2,4,8,8,11,13,14,15,18,22,22
+Imbat,,85,,,,,,,,1,1,1,1,1
+Indian Ocean Basin warming,,85,,,,,,,,,,,,
+Indian Ocean Dipole,,85,,4,7,8,10,12,14,17,18,20,23,24
+Indian summer,,60,,,1,1,1,1,1,1,1,3,5,5
+Indoor activity index,,85,,,,,,,,,,,,
+Indoor pests index,,85,,,,,,,,,,,,
+Inflow wind,,85,,,,,,,,,,,,
+Initial Spread Index,,85,,,,,,,,,,,,
+Inside slider,,85,,1,2,2,2,2,2,2,2,2,3,3
+Integrated kinetic energy,,85,,,,,1,1,1,1,1,1,1,1
+Integrated vapor transport,,85,,,,1,1,1,1,1,1,1,1,1
+Inter-monsoon,,85,,,,,1,1,1,2,2,2,2,2
+Intertropical Convergence Zone,,85,,10,25,38,46,61,78,84,91,98,106,114
+Inverted trough,,85,,,,,,,,,,,,
+Inverted-V sounding,,85,,,,,,,,,,,,
+Ionospheric scintillation,,85,,,,,,,,,,,,
+Ionospheric storm,,85,,,1,1,1,1,1,1,1,1,1,1
+Irifi,,85,,,,,,,,,,,,
+Isentropic lift,,85,,,,,,,,,,,,
+Jamrat al-Qayth,,85,,,,,,,,1,1,1,1,1
+Jarbo Gap wind,,85,,,,,,,,,,,,
+Jauk,,85,,,,,,,,,,,,
+Jellyfish,,85,,4,11,18,24,29,32,34,38,44,46,47
+Jet streak,,85,,1,3,4,4,5,5,5,5,5,5,5
+Jet stream,,60,,43,117,173,233,274,315,357,393,433,468,501
+Jilaal,,85,,,,,,,,,,,,
+Joran,,85,,,,,,,,,,,,
+JPCZ,,85,,,,,,,,,,,,
+Juniper pollen,,85,,,,,,,,,,,,
+K index,,85,,2,4,5,7,8,11,14,15,16,19,19
+Kachchan,,85,,,,,,,,,,,,
+Kaimai breeze,,85,,,,,,,,,,,,
+Karaburan,,85,,,,,,,,,,,,
+Karayel,,85,,,,,,,,,,,,
+Kaskazi,,85,,,,,,,,,,,,
+Katabatic wind,,85,,1,7,9,12,14,16,17,19,22,25,25
+Katafront,,85,,,,,,,,,,,,
+Keetch-Byram Drought Index,,85,,,,,,,,1,1,1,1,1
+Kelvin wave,,85,,5,16,20,26,26,31,31,39,39,42,45
+Keşişleme,,85,,,,,,,,,,,,
+Khamsin,,85,,1,1,1,2,5,5,5,8,9,11,11
+Khareef,,85,,,,,,,,,,,,
+Khazri,,85,,,,,,,,,,,,
+Kiremt,,85,,,,,,,,,,,,
+Kite flying index,,85,,5,7,8,10,10,10,11,11,11,11,12
+Knik wind,,85,,,,,,,,,,,,
+Knock 'em down storms,,85,,,,,,,,,,,,
+Kogarashi,,85,,,,,,,,,,,,
+Kona low,,85,,,3,3,9,10,14,14,18,23,26,28
+Kona winds,,85,,,1,2,2,2,2,4,6,10,10,10
+Košava,,85,,,1,2,2,2,2,2,2,2,2,2
+Kp index,,85,,7,16,17,25,27,32,38,50,55,58,62
+Kultuk,,85,,,,,,,,,,,,
+Kumbang wind,,85,,,,,,,,,,,,
+Kusi,,85,,,,,,,,,,,,
+Kıble,,85,,,,,,,,,,,,
+La Niña,,60,,228,492,697,922,1099,1251,1389,1516,1641,1748,1867
+Lahar,,85,,8,19,30,45,53,61,65,70,75,88,96
+Lake ice,,85,,7,16,21,30,44,57,72,82,94,103,110
+Lake level,,85,,1,3,7,7,8,10,11,11,11,11,13
+Lake-effect rain,,60,,1,2,2,3,3,3,3,3,3,3,3
+Lake-effect snow,,60,,20,44,56,71,90,96,112,120,127,130,142
+Land breeze,,85,,1,5,6,7,7,7,8,10,10,10,10
+Landfall,,60,,21,38,51,71,94,112,126,133,146,155,164
+Landslide,,60,,259,610,877,1146,1383,1630,1833,2005,2213,2384,2550
+Landspout,,85,,1,3,7,8,9,10,13,13,15,15,15
+Lao wind,,85,,,,,,,,,,,,
+Lapse rate,,85,,2,7,14,18,25,28,30,35,37,40,44
+Large hail parameter,,85,,,,,,,,,,,,
+Last frost,,60,,2,2,2,2,2,2,3,3,3,3,3
+Launch weather,,85,,,,,,,,,,,,1
+Laundry drying index,,85,,12,26,50,72,85,98,116,128,156,172,184
+Lawn mowing index,,85,,1,1,1,1,2,2,2,2,2,2,2
+Lead (sea ice),,85,,29,62,86,106,120,134,148,158,161,173,177
+Leaf wetness,,85,,,1,1,3,3,6,7,9,9,10,10
+Lee trough,,85,,,1,1,1,1,1,1,1,1,1,1
+Length of rainy season,,85,,2,2,2,3,3,4,4,4,4,5,5
+Lenticular cloud,,85,,6,16,16,17,18,22,27,28,32,36,38
+Les Suetes,,85,,,,,,,,,,,,
+Leste,,85,,,,,,,,,,1,2,2
+Levant-grégale,,85,,,,,,,,,,,,
+Levanter,,85,,,,,,,,,,,,1
+Levanter cloud,,85,,,,1,1,1,1,1,1,1,1,1
+Levanto,,85,,,,,,,,,,,,
+Level of free convection,,85,,,,,,,,,,,,
+Libeccio,,85,,1,2,2,2,2,2,2,4,4,4,4
+Lifted index,,85,,1,5,9,12,17,23,23,24,30,32,33
+Light leaf spot risk,,85,,,,1,1,2,2,2,2,3,3,3
+Lightning,,30,,243,517,783,1036,1241,1473,1716,1952,2191,2459,2737
+Lightning activity level,,85,,,1,2,4,5,7,8,9,9,10,12
+Lightning ignition risk,,85,,,,,,,,,,,,
+Linden pollen,,85,,,,,,,,,,,,
+Linear rainband,,85,,,,,,,,,,,,
+Lingering summer heat,,85,,,,1,1,2,2,2,2,2,2,2
+Little dry season,,85,,,,,,,,,,,,
+Livas,,85,,,,,,,,,,,,
+Live fuel moisture,,85,,,,,,,,,,,,
+Livestock cold stress,,85,,87,176,278,395,504,622,720,838,931,1053,1145
+Llevantada,,85,,,,,,,,,,,,
+Lodos,,85,,1,2,2,3,3,4,5,6,10,12,12
+Lombarde,,85,,,,,,,,,,,,
+Long rains,,85,,,,1,6,7,7,8,9,9,10,13
+Long wave radiation balance,,85,,,,,,,,,,,1,1
+Long waves,,85,,,1,1,2,2,2,2,2,2,3,3
+Longshore current,,85,,3,6,12,14,16,20,22,27,31,33,35
+Longwave trough,,85,,,,,,,,,,,,
+Loo,,85,,7,12,24,36,40,52,58,69,87,97,107
+Loose dry avalanche,,85,,,,,,1,1,1,1,1,2,2
+Loose wet avalanche,,85,,,,,,2,6,6,6,6,7,9
+Low adhesion,,85,,,,,,,,,,1,1,2
+Low cloud,,60,,3,6,7,9,9,9,11,15,19,20,23
+Low flow,,85,,1,2,2,2,2,2,2,2,3,3,3
+Low pressure,,60,,163,377,571,764,929,1118,1308,1480,1712,1969,2267
+Low temperature,,30,,56,110,152,202,241,278,319,367,405,444,484
+Low visibility occurrence risk index,,85,,,1,1,1,1,1,1,1,1,1,1
+Low-level jet,,85,,1,1,3,3,4,4,4,4,5,5,5
+Lowveld Fire Danger Index,,85,,,1,2,2,3,3,3,3,3,3,3
+Lull,,85,,,1,2,2,2,2,5,5,5,5,6
+Lune rousse,,85,,,,,,,,,,,,
+Maarab,,85,,,,,,,,,,,,
+Madden-Julian Oscillation,,85,,,,1,2,2,3,5,7,8,8,8
+Maestral,,85,,,,,,1,2,2,4,4,4,5
+Mahawat,,85,,,,,,,,,,,,
+Major hurricane,,60,,26,64,92,131,167,196,225,258,280,308,329
+Makeup and skincare forecast,,85,,,,,,,,,,,,1
+Malaria outlook,,85,,,,,,,1,2,3,3,4,4
+Maloja wind,,85,,,,,,,,,,,,
+Mamiri,,85,,,,,,,,,,,,
+Mango showers,,85,,1,2,2,2,3,4,5,5,6,6,8
+Maple pollen,,85,,1,2,2,2,2,2,3,4,4,4,4
+March winter,,85,,,1,1,1,1,1,1,1,1,1,1
+Marginal ice zone,,85,,,,,,,,,,,,
+Marin,,85,,,,,,,,,,,,2
+Marine heatwave,,85,,3,3,4,5,7,7,7,8,9,10,10
+Marine layer,,60,,4,9,15,15,20,26,33,36,39,41,43
+Mascarene High,,85,,,,,,,,,,,,
+Matacabras,,85,,,,,,,,,,,,
+Maximum sustained winds,,60,,4,6,10,15,19,22,26,29,30,31,33
+Maximum usable frequency,,85,,,1,2,2,2,2,2,2,2,2,2
+Maximum wave height,,85,,8,20,26,33,38,46,48,51,54,56,58
+MCS maintenance probability,,85,,,,,,,,,,,,
+Mean radiant temperature,,85,,,,,,,,1,1,1,1,1
+Mean temperature,,60,,12,40,57,73,87,104,113,123,138,148,160
+Medicane,,85,,,2,3,3,6,8,8,8,10,11,11
+Mediterranean low,,85,,,,,,,,,,,,
+Mei-yu front,,85,,,,,,,,,,,,
+Meningitis outlook,,85,,,,,,,,,,,,
+Meridional flow,,85,,,,,,,,,,,,
+Merisi,,85,,,,,,,,,,,,
+Mesocyclone,,85,,20,52,76,91,114,131,152,174,190,204,223
+Mesohigh,,85,,,1,1,1,1,1,1,1,1,1,1
+Mesolow,,85,,,,,,,,,,,,
+Mesoscale convective system,,85,,1,2,2,2,3,3,3,4,5,5,6
+Mesoscale convective vortex,,85,,,,,,,,,,1,1,1
+Mesovortex,,85,,,,,,,,,,,,
+Mesquite pollen,,85,,1,1,1,2,2,2,2,2,2,2,2
+Meteotsunami,,85,,3,8,11,13,14,14,14,15,15,15,15
+Methane,,85,,7,18,21,27,27,34,36,38,44,48,51
+Mezzar-ifoullousen,,85,,,,,,,,,,,,
+Microburst,,85,,21,60,89,113,133,148,163,177,191,201,214
+Microburst composite,,85,,,,,,,,,,,,
+Mid-flame wind,,85,,,,,,,,,,,,
+Mid-level cloud,,85,,,1,1,3,3,3,3,3,3,3,4
+Midge forecast,,85,,,1,1,1,1,1,1,2,2,2,2
+Midnight sun,,85,,,1,1,2,2,2,2,2,4,4,4
+Midsummer day,,85,,,,,,,,,,,,
+Migjorn,,85,,,,,,,,,,,,
+Migraine index,,85,,11,18,29,47,56,63,77,84,93,104,124
+Migratory high,,85,,,,,,,,,,,,
+Miller A,,85,,,,,,,,,,,,
+Miller B,,85,,,,,,,,,,,,
+Minimum central pressure,,85,,1,11,28,39,55,64,74,77,88,98,107
+Minuano,,85,,,,,,,,,,,,
+Mist,,60,,129,291,402,541,691,830,977,1137,1325,1504,1719
+Mistral,,85,,2,2,2,4,4,7,9,9,9,9,10
+Mixing height,,85,,2,3,7,12,15,19,24,26,27,28,29
+Moisture Availability Index,,85,,,,,,,,,,,,
+Moisture plume,,85,,,,,,,,,,,,
+Mold spores,,60,,118,248,325,338,354,376,391,398,410,418,430
+Moncayo,,85,,,,,,,,,,,,
+Mongolian cyclone,,85,,,,,,,,,,,,1
+Mono winds,,85,,,,,,,,,1,1,1,1
+Monsieur de Port de l'Écluse,,85,,,,,,,,,,,,
+Monsoon,,60,,660,1461,2106,2716,3255,3775,4253,4718,5187,5644,6084
+Monsoon depression,,85,,,,,1,1,1,1,1,1,1,1
+Monsoon onset,,85,,1,1,4,4,7,7,9,9,10,11,12
+Monsoon trough,,85,,1,2,4,4,4,4,4,6,6,6,7
+Mood index,,85,,,,1,3,5,8,12,13,17,19,22
+Moon altitude,,85,,6,19,30,40,53,60,72,84,97,108,117
+Moon distance,,85,,7,13,17,22,25,31,34,37,39,41,45
+Moon phase,,60,,891,1975,2871,3716,4504,5256,5912,6579,7223,7906,8533
+Moon sighting,,85,,3,10,15,25,35,39,46,49,61,70,75
+Moonrise,,60,,40,106,174,234,276,311,356,386,422,469,516
+Moonset,,60,,25,60,90,112,133,150,163,184,198,215,233
+Morget,,85,,,,,,,,,,,,
+Morning calm,,85,,,1,1,2,2,2,2,2,2,2,2
+Morning glory cloud,,85,,1,3,5,6,8,9,9,9,9,11,12
+Morning school bus index,,85,,,,,,,,,,,,
+Moryana,,85,,,,,,,,,,,,
+Mosquito activity,,85,,78,179,247,312,381,446,502,541,594,637,675
+Motorcycle weather,,85,,,,,,,1,1,1,1,1,1
+Mountain obscuration,,85,,,,1,1,1,1,1,1,1,3,3
+Mountain wave,,85,,2,3,4,5,5,5,5,9,9,11,12
+Msimu,,85,,,,,,,,,,,,
+Mugwort pollen,,85,,,,,,,,,,,1,2
+Mulberry pollen,,85,,,,,,,,,,1,1,2
+Multicell thunderstorm,,85,,,1,1,1,2,2,2,2,2,2,3
+Murlan,,85,,,,,,,,,,,,
+Mushroom forecast,,85,,1,2,2,2,2,2,3,4,6,7,9
+Mwera,,85,,,,,,,,,,,,
+Myrtle pollen,,85,,,,,,,,,,,,
+Möhlin jet,,85,,,,,,,,,,,,
+Naled (aufeis),,85,,,,,,,,,,,,
+Nashi,,85,,,,,,,,,,,,
+Natane tsuyu,,85,,,,,,,,,,,,
+Natural ice skating conditions,,85,,,,,,,,,,,,
+Nautical twilight,,85,,2,8,12,17,20,26,27,31,33,33,34
+Nawa,,85,,,,,,,,,,,,
+Near gale,,85,,,,,,,1,1,1,1,1,1
+Nemere,,85,,,,,,,,,,,,
+Nesterov Index,,85,,,,,,,,,,,,
+Net effective temperature,,85,,2,4,4,5,5,5,7,9,9,9,11
+Nettle pollen,,85,,,,1,1,1,1,1,1,2,3,3
+New snow avalanche,,85,,,,,,,,,,,,1
+Nigeq,,85,,,,,,,,,,,,
+Nightlife index,,85,,,,,,,,,,,,
+Nimbostratus,,60,,11,50,76,110,139,166,180,196,214,235,244
+Ningaloo Niño,,85,,,,,,,,,,,,
+Nitric oxide,,85,,,1,2,3,3,5,5,5,5,5,5
+Nitrogen dioxide,,85,,8,17,19,26,31,34,37,39,43,45,49
+Non-supercell tornado parameter,,85,,,,,,,,,,,,
+Nopsae,,85,,,,,,,,,,,,
+Nor'easter,,60,,243,468,663,808,919,1013,1106,1162,1231,1265,1307
+Nor'wester,,85,,4,7,8,9,11,16,19,22,23,24,24
+Nordes,,85,,,1,1,1,1,2,2,2,2,2,2
+Nordet,,85,,,,,,,,,,,,
+Noroît,,85,,,,,,,,,,,,
+Nortada,,85,,,,,,,,,,,,
+North Atlantic Oscillation,,85,,,,,,1,1,2,2,2,2,2
+Northeast monsoon,,85,,8,21,34,44,60,75,84,91,102,109,114
+Northeasterly airstream,,85,,,,,,,,1,1,1,1,1
+Northeasterly surge,,85,,,1,1,1,1,1,1,1,1,1,1
+Norther,,85,,,,,,2,3,4,4,4,5,5
+Northwest cloudband,,85,,,,,,,,,,,,
+Northwest flow,,85,,,,,,,,,,,,
+Northwest monsoon,,85,,,,1,2,2,2,3,4,7,7,7
+Oak pollen,,60,,2,7,10,11,11,13,13,14,14,15,16
+Oberwind,,85,,,,,,,,,,,,
+Occluded front,,60,,31,63,87,120,135,162,189,217,241,262,283
+Ocean currents,,85,,165,390,567,738,907,1070,1200,1327,1462,1620,1775
+Ocean heat content,,85,,,1,1,1,1,1,1,1,1,1,1
+Ocean wavelength,,85,,,,3,9,13,20,27,34,38,48,55
+Offshore flow,,85,,3,10,18,24,27,30,35,39,42,47,49
+Oilseed rape pollen,,85,,,,,,,,,,,,
+Okhotsk high,,85,,,,,,,,,,,,
+Okubo-Weiss parameter,,85,,,,,,,,,,,,
+Olive pollen,,85,,1,4,6,7,7,7,8,9,9,9,9
+Omega block,,85,,,1,1,1,1,1,1,1,2,2,2
+Onset of rains,,85,,,,,,1,1,1,1,1,1,1
+Onshore flow,,85,,2,7,9,11,12,14,15,15,15,17,17
+Ora,,85,,,,,,,,,,,,
+Orange wheat blossom midge risk,,85,,,,,,,,,,,,
+Organic aerosol,,85,,,,,,,,,,,,
+Orographic precipitation,,85,,1,5,7,9,11,11,12,15,19,26,27
+Oroshi,,85,,,,,,,,,,,,
+Ostria,,85,,,,,,,,,,,,
+Ostro,,85,,,,1,1,1,1,1,1,1,1,1
+Outdoor activity index,,85,,8,10,15,20,23,26,30,36,39,41,41
+Outdoor barbecue index,,85,,,1,4,4,5,7,9,15,19,22,26
+Outdoor concert index,,85,,,,3,3,3,3,3,3,3,3,3
+Outdoor entertaining index,,85,,,,,,,,,,,,
+Outgoing longwave radiation,,85,,,,,,,,,,,,
+Overdevelopment,,85,,,,1,1,1,1,1,1,1,1,1
+Overnight refreeze,,85,,,,1,1,1,2,3,3,3,3,3
+Overrunning,,85,,,,,,,,,,,,
+Oxygen content of the air,,85,,,1,4,5,5,9,10,12,13,15,18
+Ozone,,60,,89,216,307,385,464,535,605,670,728,772,828
+Ozone layer,,60,,16,41,62,79,99,116,131,146,154,167,188
+Pachua,,85,,,,,,,,,,,,
+Pacific Decadal Oscillation,,85,,,,1,1,1,1,1,3,3,3,3
+Pacific–North American pattern,,85,,,,,,,,,,,,
+Pali wind,,85,,,,,,,,,,,,
+Palm pollen,,85,,,,,1,1,1,1,1,1,1,1
+Palmer Drought Severity Index,,85,,,,,1,1,1,1,1,1,1,1
+Pampero,,85,,,,,,,,,,,,
+Pang winds,,85,,,,,,,,,,,,
+Panhandle hook,,85,,,,,,,,,,,,
+Panza de burro,,85,,,,,,,,,,,,
+Papagayo wind,,85,,,,,,,,,,,,
+Paracas wind,,85,,,,,,,,,,,,
+Paragliding flyability,,85,,,1,2,3,3,3,4,4,4,5,6
+Parietaria pollen,,85,,,,,,,,,,,,
+Pattern change,,85,,,,,1,1,1,1,1,2,2,2
+Peach leaf curl,,85,,,,,,,,,,,,
+Peak of the rainy season,,85,,,,,,,,,,,,
+Peler,,85,,,,,,,,,,,,
+Pembrokeshire Dangler,,85,,,,,,,,,,,,
+Peroxyacetyl nitrate,,85,,,,,,,,,,,,
+Persian Gulf trough,,85,,,,,,,,,,,,
+Persistent slab,,85,,,,,,,,,,,,1
+Pest pressure,,85,,,,,,,1,1,2,2,2,3
+Pet comfort index,,85,,1,1,1,2,2,3,4,4,6,7,7
+Phasing,,85,,,,,,,,,,,,
+Phoma leaf spot risk,,85,,,,,,,,,,,,
+Phomopsis cane and leaf spot,,85,,,,,,,,,,,,
+Physiological equivalent temperature,,85,,,,,,,,,,,,
+Pine pollen,,85,,4,9,10,11,13,18,20,21,21,21,21
+Pineapple Express,,60,,6,11,18,24,29,32,37,39,40,46,48
+Pipe freezing index,,85,,,,1,1,1,2,4,4,4,4,4
+Piteraq,,85,,,,,,,,,,,,
+Plantain pollen,,85,,,,,,,1,1,1,1,1,1
+Plasmasphere density,,85,,,,,,,,,,,,
+Plateau vortex,,85,,,,,,,,,,,,
+Plum blossom forecast,,85,,,,,,,,,,,,
+Plum rains,,85,,,1,1,3,3,4,4,4,5,5,5
+Plume rise,,85,,,,,,,,,,,,
+Plume-dominated fire,,85,,,,,,,,,,,,
+PM1,,85,,,,,,,,,,,1,1
+PM10,,85,,16,43,57,76,90,106,115,128,142,148,158
+Polar air,,85,,5,8,9,14,17,19,20,22,22,25,25
+Polar cap absorption,,85,,,,,,,,,1,1,1,1
+Polar low,,85,,,,,,,,1,1,1,1,2
+Polar night,,85,,1,1,1,2,2,4,4,5,6,6,6
+Polar vortex,,60,,40,80,110,133,164,186,203,227,247,269,294
+Pollen beetle risk,,85,,,,,,,,,,,,
+Pollen count,,30,,639,1416,2072,2697,3250,3792,4365,4930,5521,6117,6747
+Pollen season,,60,,,1,2,2,3,3,4,5,5,5,5
+Pollen tube growth,,85,,,,,,,,,,,,
+Ponant,,85,,,,,,,,,,,,
+Ponentada,,85,,,,,,,,,,,,
+Ponentino,,85,,,,,,,,,,,,
+Pontias,,85,,,,,,,,,,,,
+Popcorn thunderstorms,,60,,1,1,1,2,3,4,4,4,4,4,4
+Post-tropical cyclone,,85,,,1,2,3,3,4,4,4,4,4,4
+Potato blight,,85,,2,2,5,8,13,17,18,20,29,32,41
+Potential temperature,,85,,,,3,3,3,4,4,4,4,4,4
+Potential tropical cyclone,,85,,,1,1,1,1,1,1,1,1,1,1
+Potential vorticity,,85,,1,4,6,7,9,9,9,11,12,12,14
+Powdery mildew risk,,85,,,,,,,,,,,,
+Power disruption index,,85,,,1,1,1,1,1,1,3,3,3,3
+Poyraz,,85,,,,1,2,2,2,2,3,3,3,3
+Precipitable water,,85,,3,6,7,8,8,10,12,13,13,13,13
+Precipitation,,30,,1640,3957,6009,7926,9691,11428,13120,14694,16343,18085,19773
+Precipitation coverage,,85,,6,13,48,154,247,334,420,504,588,683,773
+Precipitation outlook,,85,,1,1,1,1,2,3,3,3,3,3,3
+Precipitation timing,,60,,7,11,39,86,131,172,205,244,298,342,402
+Precipitation type,,60,,6,12,16,27,35,47,54,65,78,83,99
+Pressure gradient,,85,,10,25,36,45,59,74,88,98,111,124,139
+Pressure system,,60,,43,90,152,232,293,344,398,442,506,557,613
+Privet pollen,,85,,,,,,,,,,,,
+Probability of ignition,,85,,4,5,9,10,16,17,18,18,18,18,18
+Puelche,,85,,,,,,,,,,,,
+Pulenat,,85,,,,,,,,,,,,
+Pulse thunderstorm,,60,,2,2,3,3,3,3,4,4,4,5,5
+Purvaiya,,85,,,,,,,,,,,,
+Pyrocumulonimbus,,85,,3,7,7,9,9,9,10,11,14,14,15
+Père-Lachaise,,85,,,,,,,,,,,,
+Q-vector divergence,,85,,,,,,,,,,,,
+Qualicum wind,,85,,,,,,,,,,,,
+Quasi-biennial oscillation,,85,,,,1,1,1,1,1,4,4,4,4
+Racecourse going,,85,,,,,,,,,,,,
+Raco,,85,,,,,,,,,,,,
+Radar reflectivity,,85,,,,,,,,,1,1,1,1
+Radiation at flight level,,85,,6,18,27,37,44,46,51,63,65,71,82
+Radiation fog,,85,,1,1,2,5,5,8,8,9,9,9,9
+Radiation frost,,85,,,,,,,,,,,,
+Radiational cooling,,85,,,,,,,,,,,,
+Radioactive cloud,,85,,21,47,79,104,120,134,153,175,192,207,221
+Ragweed pollen,,60,,24,39,54,67,80,84,92,100,105,112,121
+Rail temperature,,85,,2,2,4,5,5,6,7,7,7,7,11
+Rain,,10,,1075,2518,3774,4879,5905,6941,7936,8885,10007,11096,12243
+Rain bands,,85,,4,4,5,5,5,6,9,11,12,12,13
+Rain days,,60,,3,8,13,14,17,21,24,29,32,34,39
+Rain on snow,,85,,,,,1,1,1,1,2,2,2,2
+Rain shadow,,85,,4,9,11,15,18,21,24,28,28,30,35
+Rain shield,,85,,,,,,,,,,,,
+Rain-snow line,,85,,1,1,1,1,1,1,1,1,1,2,3
+Rainfall amount,,60,,340,736,1148,1597,2017,2440,2846,3230,3642,4067,4539
+Rainfall intensity,,60,,28,66,111,145,202,259,297,335,376,409,446
+Rainstorm,,60,,14,42,62,84,108,130,149,169,188,210,228
+Rainy season,,60,,1,2,2,2,5,5,5,6,6,7,9
+Rainy season cessation,,85,,1,2,2,2,2,2,2,3,3,3,3
+Rapid closing of coastal leads,,85,,,,,,,,,,,,
+Rapid settlement,,85,,1,1,1,2,2,2,2,2,2,2,2
+Rashabar,,85,,,,,,,,,,,,
+Rate of spread,,85,,8,13,16,18,23,30,32,35,38,40,45
+RealImpact Scale for Hurricanes,,85,,,,,,,,,,2,2,2
+Rear inflow jet,,85,,,,,,,,,,,,
+Record heat,,60,,5,11,13,14,16,17,18,18,18,19,20
+Record low,,60,,1,2,2,4,5,5,6,6,7,7,7
+Red Sea trough,,85,,,,,,,,,,,,
+Regañón,,85,,,,,,,,,,,,
+Relative humidity recovery,,85,,,,,,,,1,1,1,1,2
+Remnant low,,85,,,1,3,5,5,5,5,5,6,6,6
+Reservoir inflow,,85,,1,5,6,6,6,6,7,9,10,10,13
+Ressaca,,85,,,,,,,,,,,,
+Return flow,,85,,,,,,,,,,,,
+Return of the south wind,,85,,,,,4,4,5,5,6,11,12,12
+Ridge,,60,,4,8,12,19,22,24,27,28,31,31,32
+Ridgetop wind,,85,,,1,1,1,1,1,1,1,1,1,1
+Rime ice,,85,,3,6,10,13,22,26,30,33,35,39,44
+Ring of fire storms,,85,,,,,,1,1,1,1,2,2,2
+Rip currents,,60,,26,59,85,114,130,142,154,168,180,194,205
+River flood,,60,,4,10,18,31,40,48,57,63,71,79,88
+River flow,,85,,3,20,23,34,43,51,57,62,77,81,92
+River ice,,85,,,1,1,1,1,3,4,7,7,7,8
+River level,,60,,160,342,476,562,652,751,847,934,1029,1121,1213
+Road conditions,,60,,121,257,376,479,579,666,731,817,897,977,1059
+Road subsurface temperature,,85,,,,,,,,,,,,
+Road surface freezing point,,85,,,,,,,,,,,,1
+Road surface friction,,85,,1,2,5,12,17,19,21,24,28,32,36
+Road surface temperature,,85,,1,3,9,11,13,17,19,22,23,31,32
+Root fly forecast,,85,,,,,,,,,,,,
+Rossby wave,,85,,1,1,2,2,2,3,3,3,4,4,4
+Running index,,85,,15,32,53,93,139,194,246,298,336,401,440
+Runoff,,85,,14,30,38,49,57,67,73,79,85,96,106
+Runoff index,,85,,,,,,,,,,,,
+Russian thistle pollen,,85,,,,,,,,,,,,
+Rye pollen,,85,,2,3,3,3,4,4,6,6,7,8,10
+Sagebrush pollen,,85,,,,,,,,,,,,
+Saharan air layer,,60,,3,5,8,12,14,16,19,21,21,21,21
+Sahili,,85,,,,,,,,,,,,
+Saikan,,85,,,,,,,,,,,,
+Sailing index,,85,,1,3,6,8,12,16,20,23,23,24,28
+Salinity intrusion,,85,,45,103,144,174,205,236,256,282,311,338,358
+Samhan saon,,85,,,,,,,,,,,,
+Santa Ana Wildfire Threat Index,,85,,,,,,,,,,1,1,1
+Santa Ana winds,,60,,7,14,23,27,39,42,46,52,55,59,68
+Santa Lucia winds,,85,,,,,,,,,,,,
+Sarayat,,85,,,,,,,,,,,,1
+Sargassum,,85,,,4,8,10,14,14,17,18,21,24,25
+Sarma,,85,,,,,,,1,1,1,1,1,1
+Sastrugi,,85,,,,,,,1,1,1,1,1,1
+Sazanka tsuyu,,85,,,,,,,,,,,,
+Scandinavian high,,85,,,,,,,,,,,,
+Schafskälte,,85,,1,1,1,1,1,1,1,1,1,1,1
+Sea breeze,,60,,11,28,39,52,54,66,74,84,92,103,114
+Sea breeze convergence zone,,85,,,,,,1,1,1,1,1,1,1
+Sea fog,,60,,2,6,8,12,16,19,24,26,32,35,42
+Sea ice,,85,,2,12,13,16,18,20,22,24,27,30,34
+Sea ice surface temperature,,85,,,,,,,,,,,,
+Sea of Japan low,,85,,,,,,,,,,,,
+Sea salt aerosol,,85,,1,1,2,3,4,5,5,5,5,5,5
+Sea smoke,,85,,,1,2,2,2,2,2,2,2,2,2
+Sea state,,60,,124,296,415,457,499,546,598,652,704,753,810
+Seas radius,,85,,,,,,,,,,,,
+Seasonal outlook,,60,,4,9,19,27,32,37,40,44,49,51,51
+Seasonal precipitation outlook,,60,,4,6,6,8,8,8,9,9,10,11,11
+Seasonal snowfall,,60,,,1,1,2,2,3,3,3,3,3,3
+Secondary inorganic aerosol,,85,,,1,2,2,2,2,3,3,4,4,4
+Sedge pollen,,85,,,,,,,,,,,,
+Seeing,,85,,2,5,10,10,11,13,16,21,24,27,29
+Seiche,,85,,,2,3,4,7,8,8,9,9,11,11
+Septoria risk,,85,,,,,,,,,,,,
+Set waves,,85,,1,1,1,1,1,1,2,4,4,5,5
+Severe cyclonic storm,,85,,,,,,,,,,,,
+Severe Fire Danger Index,,85,,,,,,,,,,,,
+Severe gale,,85,,,1,1,1,2,3,3,3,4,4,5
+Severe thunderstorm,,30,,65,131,178,227,285,325,382,429,486,531,563
+Severe tropical cyclone,,85,,3,6,9,13,14,17,19,21,27,27,30
+Severe tropical storm,,85,,6,12,23,32,46,50,56,60,67,70,79
+Severe typhoon,,85,,1,2,4,4,4,4,5,5,6,9,10
+Severely hot day (40 °C day),,85,,,,,,,,,,,,
+Shamal,,85,,,,1,1,2,2,3,3,3,3,3
+Sharav,,85,,,,,1,2,3,3,3,3,3,4
+Sharqi,,85,,1,2,2,2,2,2,2,2,3,3,3
+Sharqiya,,85,,,,,,,,,,,,
+She-oak pollen,,85,,,,,,,,,,,,
+Shear line,,85,,,1,4,6,8,14,16,18,23,24,25
+Sheila's Brush,,85,,,,,,,,,,,,
+Shelonik,,85,,,,,,,,,,,,
+SHERBE,,85,,,,,,,,,,,,
+Shopping index,,85,,,,,2,3,4,4,4,6,7,8
+Shorebreak,,85,,,,,,,,,1,1,1,1
+Shorefast ice,,85,,,1,2,2,2,2,2,2,2,2,2
+Short rains,,85,,,,,2,2,2,2,2,2,2,2
+Shortwave,,85,,,1,1,1,2,2,2,2,2,2,2
+Showalter index,,85,,,,,,,,,,,,
+Showers,,30,,75,146,217,282,340,400,455,518,580,634,700
+Siberian High,,85,,,,,,,,,,1,1,1
+Significant hail parameter,,85,,,,,,,,,,,,
+Significant tornado parameter,,85,,2,3,4,4,6,9,9,9,10,10,11
+Significant wildland fire potential,,85,,,1,2,2,2,2,2,2,2,3,4
+SILT,,85,,,6,8,12,16,20,25,27,30,34,38
+Simoom,,85,,,,,1,1,2,2,2,2,3,3
+Sinus headache index,,85,,1,3,3,4,4,5,5,5,5,9,9
+Sirocco,,85,,1,1,2,3,3,5,5,8,8,11,12
+Skateboarding index,,85,,,,,,,,,,,,
+Ski conditions,,60,,9,14,17,20,23,25,30,31,33,35,38
+Sky transparency,,85,,8,13,14,22,23,26,30,35,36,37,40
+Sleep index,,85,,8,14,24,28,33,35,39,40,44,46,46
+Sleet,,30,,1248,2721,3896,5012,5961,6863,7672,8379,9095,9836,10522
+Slug activity,,85,,,,,,,,,,,,
+Slush,,60,,33,75,97,127,156,180,195,220,238,255,274
+Slush flow,,85,,,,,,,,,,,,
+Smog,,60,,263,503,711,926,1104,1281,1439,1579,1719,1861,2015
+Smoke dispersion,,85,,2,5,7,11,15,18,20,22,22,24,24
+Sneaker waves,,85,,,,1,1,2,3,4,6,8,8,8
+Snirt,,85,,,,,,,,,,,,
+Snow,,10,,811,1768,2486,2986,3461,3955,4474,4995,5600,6202,6896
+Snow accretion,,85,,,,2,2,2,2,2,2,2,2,2
+Snow day,,60,,82,160,220,269,310,368,407,441,472,496,530
+Snow depth,,60,,37,76,112,185,250,306,356,415,483,556,635
+Snow drought,,85,,1,1,1,1,1,1,1,1,1,1,1
+Snow evaporation,,85,,,,,,,,,,,,
+Snow grains,,85,,4,7,12,12,12,12,13,13,13,14,14
+Snow level,,60,,23,53,81,103,135,153,161,174,194,208,227
+Snow load,,85,,5,7,13,15,15,16,16,17,19,19,22
+Snow mold,,85,,,,,,,,1,1,1,1,1
+Snow quality,,60,,13,31,45,57,65,80,89,95,99,113,120
+Snow showers,,60,,4,4,7,8,8,10,13,13,14,18,18
+Snow squall,,60,,18,36,50,64,72,84,95,103,110,114,122
+Snow streamer,,85,,,,,,,,,,,,
+Snow temperature,,85,,,,,,2,3,3,3,4,5,8
+Snow water equivalent,,85,,3,7,10,14,17,21,23,24,26,27,29
+Snow-to-liquid ratio,,85,,10,33,46,55,68,81,91,100,117,123,134
+Snowfall accumulation,,60,,323,655,953,1214,1474,1709,1924,2107,2354,2553,2800
+Snowfall rate,,85,,4,6,13,16,20,25,28,30,34,41,46
+Snowmaking weather,,85,,,,,,,,,,,1,1
+Snowmelt,,60,,2,8,12,16,22,26,28,30,32,37,42
+Snowmobiling index,,85,,,,,,,,,,,,
+Snowpack,,85,,7,11,14,15,20,24,26,27,32,34,35
+Soil dryness index,,85,,,,,,,,,,,,
+Soil moisture,,85,,33,89,120,165,212,260,309,341,381,425,464
+Soil temperature,,85,,26,67,95,120,151,184,210,235,263,296,312
+Soil water index,,85,,,,,,1,1,1,1,1,1,1
+Solaire,,85,,,,,,,,,,,,
+Solano,,85,,,,,,,,,,,,
+Solar activity,,85,,4,14,17,20,29,37,41,48,51,56,59
+Solar cycle,,85,,,1,2,3,6,12,13,18,19,21,25
+Solar flare,,60,,136,303,464,609,712,848,937,1030,1117,1198,1290
+Solar noon,,85,,,1,1,3,4,5,7,7,8,8,8
+Solar radiation,,85,,300,641,893,1157,1387,1636,1827,2021,2229,2436,2632
+Solar radio flux (F10.7),,85,,,,1,2,3,5,7,8,8,8,8
+Solar warming,,85,,,,,,,,,,,,
+Solar wind,,85,,15,35,47,62,73,80,97,105,116,120,133
+Solar wind density,,85,,,1,1,1,1,1,1,1,2,2,2
+Somali jet,,85,,,,,,,,,,,,
+South American low-level jet,,85,,,,,,,,,,,,
+South Atlantic Convergence Zone,,85,,,,,,,,,,,,
+South Pacific Convergence Zone,,85,,,,,,,,,,1,1,1
+South-coast low,,85,,,,,,,,,,,,
+Southerly buster,,85,,,,,,1,1,1,1,1,1,1
+Southern Annular Mode,,85,,9,17,22,26,34,42,52,58,68,77,82
+Southwest monsoon,,85,,11,26,42,54,69,81,91,104,112,119,133
+Southwest vortex,,85,,,,,,,,,,,,
+Southwesterly flow,,85,,,,,,,,,,,,
+Sowing window,,85,,1,2,2,2,3,3,3,3,3,3,3
+Soybean rust,,85,,,,,,,,,,,,
+Spacecraft charging,,85,,,,,,,,,,,,
+Spanish plume,,85,,,,,,,,,,,,1
+Split flow,,85,,,,,,,,,,,,
+Spotting,,85,,,,,,1,1,1,1,1,1,1
+Spray,,85,,,1,2,4,4,4,5,7,8,9,11
+Spraying conditions,,85,,2,2,2,2,2,2,2,2,2,2,2
+Spread Component,,85,,,3,4,4,5,5,5,6,6,6,7
+Spring flooding,,85,,,3,5,6,7,8,8,10,10,11,11
+Spring flowering forecast,,85,,,,,,,,,,2,3,4
+Spring rain,,85,,,,,1,1,1,1,1,1,1,1
+Sprinkles,,60,,5,9,14,21,26,31,33,39,42,48,50
+Squall,,60,,79,180,247,320,383,431,483,511,551,580,606
+Squall line,,85,,7,13,21,29,31,36,46,47,48,51,57
+Squamish wind,,85,,,,,,,,,,,,
+Stage of development,,85,,,1,2,2,2,3,4,4,5,6,6
+Stamukhi,,85,,,,,,,,,,,,
+Standardized Precipitation Index,,85,,,2,2,3,3,4,5,6,6,6,6
+Standardized Precipitation-Evapotranspiration Index,,85,,,1,1,1,1,1,1,1,1,1,1
+Stargazing conditions,,85,,7,24,38,60,81,100,120,143,165,185,197
+Static index,,85,,,,8,42,81,100,120,137,149,164,184
+Stationary front,,60,,10,17,21,28,35,40,41,42,42,42,44
+Steering winds,,85,,1,1,1,1,1,1,1,1,1,2,2
+Sting jet,,85,,,,1,2,2,2,2,2,3,3,3
+Stokes drift,,85,,,,,,,,,,,,
+Storm duration,,60,,,,4,10,14,19,25,30,39,46,51
+Storm initiation,,85,,1,2,3,16,30,37,42,50,55,64,69
+Storm intensity,,60,,40,91,149,228,300,366,422,469,528,564,620
+Storm mode,,85,,,1,2,3,4,5,8,11,11,11,14
+Storm motion,,60,,39,85,151,247,356,442,548,630,720,806,884
+Storm slab,,85,,,1,2,4,4,4,5,7,8,9,13
+Storm surge,,60,,97,195,299,399,475,544,613,669,725,799,846
+Storm tide,,85,,1,5,6,7,8,11,11,11,13,13,14
+Storm track,,60,,79,167,237,310,395,486,547,605,678,741,786
+Storm-force winds,,85,,1,4,6,9,13,16,20,24,28,37,37
+Storm-relative helicity,,85,,3,8,12,16,17,19,21,25,27,29,30
+Stratocumulus,,85,,2,5,6,9,11,17,18,20,22,24,28
+Stratospheric humidity,,85,,,,,,,,,,,,
+Streamfunction,,85,,,,,,,,,,,,
+Stroke risk index,,85,,1,5,7,7,8,12,14,16,19,20,21
+Structural currents,,85,,,,,,,,,,,,
+Suao,,85,,,,,,,,,,,,
+Subsidence,,85,,,1,1,1,1,1,1,1,2,2,2
+Subtropical depression,,85,,2,2,2,2,3,3,3,3,3,3,3
+Subtropical low,,85,,,,,1,2,2,2,2,2,2,2
+Subtropical ridge,,85,,3,6,7,7,8,8,9,10,11,13,13
+Subtropical storm,,85,,1,2,4,4,6,6,8,8,10,10,12
+Sudden stratospheric warming,,85,,4,7,10,12,13,14,17,18,21,22,27
+Sukhovey,,85,,,,,,,,,,,,
+Sulfur dioxide,,85,,3,10,18,27,29,38,43,48,53,58,66
+Sumatra squall,,85,,1,2,5,5,5,6,7,7,8,8,8
+Summer day (25 °C day),,85,,,,,,,,,,,,
+Summer simmer index,,85,,,,,2,2,2,2,2,2,2,2
+Sun angle,,85,,10,26,41,58,83,98,110,119,136,144,161
+Sun glare,,85,,7,9,15,18,19,21,24,25,28,29,29
+Sun shower,,60,,25,50,70,96,123,141,163,177,192,208,226
+Sundowner winds,,85,,,,,,,,1,1,1,2,3
+Sunglasses index,,85,,,,,,,,,,,,
+Sunrise time,,30,,338,771,1174,1562,1893,2232,2534,2827,3148,3433,3806
+Sunscald,,85,,,,,,1,1,1,1,1,1,1
+Sunset quality,,85,,4,9,12,17,23,25,29,34,45,47,50
+Sunset time,,30,,528,1164,1761,2294,2782,3245,3724,4143,4593,5002,5434
+Sunshine,,10,,297,653,1025,1399,1746,2083,2432,2715,3038,3361,3741
+Sunshine hours,,60,,7,17,25,45,54,67,84,104,122,147,173
+Sunspots,,85,,8,21,29,40,52,57,63,69,70,74,76
+Super cyclonic storm,,85,,3,5,7,7,7,8,11,11,11,12,13
+Super typhoon,,60,,8,26,50,71,94,108,119,132,143,153,159
+Supercell,,60,,52,105,148,202,232,257,297,337,365,397,436
+Supercell composite parameter,,85,,,1,1,1,1,1,1,1,1,1,1
+Supercooled large drops,,85,,1,4,5,6,6,7,7,7,7,7,8
+Superfog,,85,,,,,,,,,,,1,1
+Suppressed precipitation,,85,,,,,,,,,,,,
+Surada,,85,,,3,3,4,4,6,7,7,7,7,7
+Surazo,,85,,,,,,,,,,,,
+Surf,,60,,44,111,166,222,253,283,320,358,408,448,491
+Surf quality,,60,,9,19,24,30,33,36,39,43,48,50,58
+Surface albedo,,85,,44,86,126,159,187,207,225,243,268,296,311
+Surface fuel consumption,,85,,,,,,,,,,,,
+Surface hoar,,85,,1,3,5,6,6,8,11,11,11,11,11
+Surface salinity,,85,,,,,3,6,6,9,9,12,14,16
+Surface water flooding,,85,,,2,3,4,5,6,6,7,7,8,9
+Surface water index,,85,,,,,,,,,,,,
+Suroît,,85,,,,,,,,,,,,
+SWEAT index,,85,,,4,6,7,8,9,12,13,13,14,14
+Sweetgum pollen,,85,,,,,,,,,,,,
+Swell,,60,,240,507,747,991,1170,1361,1530,1726,1927,2095,2282
+Swell direction,,85,,21,35,54,70,82,103,112,126,141,157,172
+Swell period,,85,,36,82,120,152,181,215,240,266,293,324,354
+Swell surge,,85,,,1,2,2,3,3,3,3,4,4,4
+Sycamore pollen,,85,,,1,1,1,1,1,2,2,2,2,2
+Séchard,,85,,,,,,,,,,,,
+T index,,85,,,,,,,,,,,,
+Tail-end of a frontal system,,85,,,,2,2,2,2,2,2,2,2,2
+Tailwinds,,85,,10,21,32,43,48,57,66,72,77,83,88
+Taku wind,,85,,1,1,1,1,1,2,2,2,2,2,2
+Tangambili,,85,,,,,,,,,,,,
+Tapayagua,,85,,,,,,,,,,,,
+Tar spot,,85,,,,,,,,,,,,
+Tauernwind,,85,,,,,,,,,,,,
+Temperature,,10,,512,1208,1901,2558,3140,3771,4374,4990,5684,6355,7074
+Temperature anomaly,,60,,1,3,6,7,8,8,10,10,11,11,12
+Temperature difference skin index,,85,,,,,,,,,,,,
+Temperature inversion,,60,,23,46,70,80,96,108,128,139,148,163,179
+Temperature recovery,,85,,,,,,,,,,,,
+Temperature-dew point spread,,85,,7,12,20,26,28,33,34,37,40,40,41
+Temperatures aloft,,85,,3,3,3,5,5,6,8,10,11,12,12
+Temporal,,85,,1,1,1,1,1,2,3,5,7,7,7
+Tennis index,,85,,,,,,,,1,1,1,1,1
+Terral,,85,,,,1,1,1,1,1,1,1,1,1
+Texas low,,85,,,,,,,,,,,,
+Thaw,,60,,7,11,14,18,25,25,31,35,37,37,41
+Thaw depth,,85,,,,,,,,,,,,
+Thawing degree days,,85,,,,,,,,,,,,
+The build-up,,85,,,,,,1,2,2,2,2,3,4
+The Hawk,,85,,,,,,,,,1,1,1,1
+Thermal belt,,85,,,,,,,,,,,,
+Thermal high,,85,,,,,,,,,,,,
+Thermal index,,85,,,1,1,2,2,3,3,4,5,5,6
+Thermal low,,85,,,,,2,2,2,2,3,3,3,3
+Thermal ridge,,85,,,,,,,,,,,,
+Thermal summer onset,,85,,,,1,1,1,1,1,1,1,1,2
+Thermal winter onset,,85,,,1,1,1,1,2,2,2,2,2,2
+Thermals,,85,,11,44,67,89,114,132,151,162,177,194,202
+Thermospheric density,,85,,1,3,4,4,4,4,4,5,5,5,6
+Thermospheric temperature,,85,,,,,,,,,,,,
+Theta-e ridge,,85,,,,,,,,,,,,
+Thickness,,85,,5,11,15,20,27,33,39,44,48,50,52
+Thirst index,,85,,,,1,2,2,2,2,2,2,2,2
+Thundersnow,,60,,53,124,194,234,287,329,365,397,424,463,504
+Thunderstorm asthma,,100,,234,598,914,1249,1586,1934,2291,2556,2871,3164,3514
+Thunderstorms,,10,,685,1624,2518,3393,4214,5108,5955,6837,7825,8943,10080
+Thundery low,,85,,,,,,,,,,,,
+Tick activity,,85,,2,3,5,5,9,12,13,14,15,17,19
+Tidal bore,,85,,1,1,2,2,2,2,2,2,4,5,5
+Tidal coefficient,,85,,,,,,,1,1,1,1,2,2
+Tidal flooding,,85,,2,7,8,9,11,14,15,17,19,20,21
+Tide rips,,85,,,,3,5,5,6,6,8,9,11,13
+Tide times,,60,,818,1862,2801,3665,4445,5211,5961,6621,7276,7917,8569
+Tiempo sur,,85,,,,,,,,,,,,
+Tire change weather,,85,,,,,,,,,,,,
+Tivano,,85,,,,,,,,,,,,
+Tormenta de Santa Rosa,,85,,,,,,,,,,,,
+Tornado,,30,,1744,3907,5837,7692,9459,11257,12901,14537,16237,18003,19810
+Tornado condition index (TORCON),,85,,,,1,1,1,1,2,4,5,5,5
+Tornado season,,60,,,1,4,5,6,7,7,8,9,10,11
+Torrid night,,85,,,,,,,,,,,,
+Total electron content,,85,,,,,,,,1,1,1,1,1
+Total fuel consumption,,85,,,,,,,,,,,,
+Total totals index,,85,,,,,,1,1,1,1,1,1,1
+Total water level,,85,,,1,48,209,373,520,644,789,936,1081,1223
+Toureillo,,85,,,,,,,,,,,,
+Touz,,85,,,,,1,1,1,1,1,1,1,1
+Towering cumulus,,85,,,,1,1,3,4,5,6,6,8,8
+Trade winds,,60,,25,49,67,78,94,105,113,124,139,148,154
+Training storms,,85,,1,2,2,2,2,2,2,2,2,2,2
+Tramontane,,85,,,,,1,1,1,3,3,5,5,5
+Transport wind,,85,,,,,,,,1,1,1,1,1
+Travel index,,85,,,,,,1,2,2,2,2,4,5
+Traverse,,85,,,,,,,,,,,,
+Traverse-haute,,85,,,,,,,,,,,,
+Tree pollen,,60,,13,30,43,58,71,72,78,86,88,100,106
+Triple point,,85,,2,3,5,5,5,5,5,5,6,6,7
+Tropical air,,85,,1,1,2,2,3,3,3,3,5,5,5
+Tropical cyclone formation,,85,,,2,3,5,8,9,14,16,20,23,27
+Tropical cyclone rapid intensification,,85,,,,,,,,,,,,
+Tropical cyclone strike probability,,85,,,,,,,,,,,,
+Tropical depression,,60,,26,62,96,115,145,173,193,215,239,249,265
+Tropical easterly jet,,85,,,,,,,,,,,,
+Tropical low,,85,,6,14,25,36,43,52,56,61,67,74,77
+Tropical night,,85,,,1,1,1,2,2,2,3,4,5,6
+Tropical rainstorm,,85,,5,12,19,31,34,37,44,50,57,61,68
+Tropical storm,,60,,165,374,564,723,851,956,1054,1143,1249,1339,1436
+Tropical upper tropospheric trough,,85,,,1,1,1,1,1,1,1,1,1,1
+Tropical wave,,60,,2,5,6,8,13,14,16,19,19,20,22
+Tropical-storm-force winds,,85,,,,,,,,,,,,
+Tropopause height,,85,,,1,3,5,6,8,9,11,12,12,12
+Trough,,60,,21,53,70,94,120,139,161,180,194,210,227
+Trough of warm air aloft,,85,,2,2,3,3,3,3,3,3,3,3,4
+Trough tilt,,85,,,,,,,,,,,,
+Tsiokantimo,,85,,,,,,,,,,,,
+Tule fog,,85,,1,2,4,7,8,8,10,10,10,13,13
+Turbulence,,60,,116,258,365,489,589,689,789,862,936,1025,1124
+Turkana jet,,85,,,,,,,,,,,,
+Turnagain Arm wind,,85,,,,,,,,,,,,
+TV watching index,,85,,,,1,1,1,1,1,1,1,1,1
+Twilight,,60,,26,57,70,91,116,126,147,170,186,200,215
+Twin lows,,85,,,,,,,,,,,,
+Typhoon,,60,,978,2287,3470,4634,5666,6669,7670,8611,9624,10647,11647
+Umbrella index,,60,,12,24,41,60,67,85,93,114,125,142,164
+Undermined snow,,85,,,,,2,2,2,2,2,2,2,2
+Universal thermal climate index,,85,,1,1,2,2,2,2,2,3,5,5,5
+Updraft,,85,,10,20,28,40,50,60,73,82,91,99,109
+Updraft helicity,,85,,,2,3,5,7,8,10,10,11,11,13
+Upper front,,85,,,,,,,,,,,,
+Upper-level divergence,,85,,,,,2,2,4,5,7,8,10,10
+Upper-level low,,85,,,,,,1,1,1,1,1,1,1
+Upslope flow,,85,,2,6,7,8,8,9,10,12,13,14,16
+Upslope snow,,85,,1,1,1,1,1,1,1,1,1,1,1
+Upwelling,,85,,5,16,23,30,34,37,38,39,41,44,46
+Urban flooding,,85,,3,8,9,14,14,15,15,15,15,15,20
+Urban heat island,,85,,,,,,,,,,,,
+UV index,,30,,3191,7307,10879,14195,17163,20160,22989,25644,28428,31079,33804
+V-shaped storm,,85,,,,,,,,,,,,
+Valley fog,,85,,,,,,,,,,2,2,3
+Vapor pressure deficit,,85,,2,4,6,7,9,9,10,12,13,13,14
+Vardaris,,85,,,,,,,,,,,,
+Vaudaire,,85,,,,,,,,,,,,
+Velocity potential,,85,,,1,1,1,1,1,1,1,1,1,1
+Vendaval,,85,,,,,1,1,1,1,1,1,1,1
+Vent blanc,,85,,,,,,,,,,,,
+Vent de bas,,85,,,,,,,,,,,,
+Vent du large,,85,,,,,,,,,,,,
+Ventilation index,,85,,5,6,8,8,9,10,11,12,12,12,16
+Veranico,,85,,,,,,,,,,,,
+Veranillo de San Juan,,85,,,,,,,,,,,,
+Verkhovik,,85,,,,,,,,,,,,
+Vertical velocity,,85,,,5,8,9,11,14,15,15,18,19,19
+Vertical visibility,,85,,,1,1,1,4,4,5,5,5,5,5
+Very severe cyclonic storm,,85,,,,,,,,,,,,
+Vibrio,,85,,,,,,,,,,,,
+Viechtauer Wind,,85,,,,,,,,,,,,
+Viento blanco,,85,,,,,,,,,,,,
+Vinessa,,85,,,,,,,,,,,,
+Violent storm,,85,,,1,1,2,2,2,3,3,3,4,4
+Virga,,85,,37,84,143,186,217,261,303,330,352,379,403
+Visibility,,60,,706,1627,2395,3122,3726,4336,4856,5350,5880,6415,6904
+Vog,,85,,7,13,22,30,45,53,59,64,74,79,82
+Volatile organic compounds,,85,,1,9,10,11,14,14,21,21,23,25,25
+Volcanic ash,,60,,150,320,456,606,721,861,980,1080,1190,1288,1403
+Vorticity,,85,,13,24,30,35,43,50,56,63,66,72,77
+Vorticity generation parameter,,85,,,,,,,,,1,1,1,1
+Wadi flooding,,85,,8,12,24,28,32,40,47,52,57,62,65
+Wake low,,85,,,,,,,,,,,,
+Walker circulation,,85,,,,,2,5,5,5,6,6,6,7
+Walnut pollen,,85,,,,,,,,1,1,1,1,1
+Wambraw,,85,,,,,,,,,,,,
+Warm air advection,,85,,1,3,3,3,3,3,3,3,3,3,4
+Warm conveyor belt,,85,,,,,,,,,,,,
+Warm front,,60,,69,134,196,256,315,359,386,418,455,506,546
+Warm nose,,85,,,,,,,,,,,,
+Warm sector,,85,,,,,,,,,,1,1,2
+Warm spell,,60,,,,,,,,,,1,1,1
+Washoe zephyr,,85,,,,,,,,,,,,
+Wasm rains,,85,,,,,,,,,,,,
+Water density,,85,,,,,,,,,,,3,11
+Water film thickness,,85,,,,,,,,,,,,
+Water supply,,85,,,,,2,2,2,2,2,3,3,4
+Water temperature,,60,,161,339,473,576,673,766,857,973,1062,1162,1259
+Watering needs,,85,,6,10,14,23,25,27,31,31,35,42,45
+Waterspout,,60,,109,238,338,429,520,611,696,764,834,886,928
+Wave frequency,,85,,,,3,5,6,10,14,15,15,18,19
+Wave height,,60,,351,799,1205,1549,1867,2150,2457,2732,3045,3401,3769
+Wave overtopping,,85,,,,,,,,,,1,1,1
+Wave power,,85,,5,8,14,24,27,31,37,47,50,55,58
+Wave run-up,,85,,,,2,3,3,3,3,3,4,4,4
+Weather front,,60,,117,274,389,504,625,725,831,917,1026,1132,1230
+Weather pain forecast,,85,,,1,2,2,3,3,3,3,3,3,5
+Weather window,,85,,,,,,,,,,,,
+Weed pollen,,85,,5,11,17,24,25,28,28,32,33,33,33
+West Pacific Oscillation,,85,,,,,,,,,,,,
+West-high east-low pressure pattern,,85,,,,,,,,,,,,
+Westerly wind burst,,85,,,,,,,,,,,,
+Western disturbance,,85,,,1,3,3,3,5,7,9,10,11,13
+Wet bulb zero,,85,,,,,2,3,5,6,6,6,6,7
+Wet slab,,85,,,,,,,,,,,,
+Wet snow avalanche,,85,,,,,,1,1,1,1,2,2,2
+Wet spell,,60,,,1,3,3,4,7,8,9,9,9,10
+Wet-bulb globe temperature,,85,,5,20,30,43,52,59,72,75,79,88,92
+Wet-bulb potential temperature,,85,,39,69,94,131,160,184,213,239,260,287,317
+Wet-bulb temperature,,85,,93,224,330,406,487,568,621,674,734,782,828
+Wetting rain,,85,,,1,1,1,1,1,1,2,2,2,2
+Wheat rust,,85,,,,,,,,,,,,
+White mold,,85,,,,,,,,,,,,
+Whiteout,,60,,6,8,13,18,26,30,31,33,39,40,46
+Wildfire season,,60,,,1,1,3,4,4,5,5,6,6,7
+Wildfire smoke,,60,,108,267,378,478,546,630,703,751,815,878,924
+Williwaw,,85,,,,,,,,,,,,
+Willow pollen,,85,,1,1,2,4,5,5,6,6,6,6,9
+Wind,,10,,1448,3299,5004,6700,8216,9793,11275,12706,14271,15879,17514
+Wind chill,,30,,448,1012,1450,1868,2242,2534,2819,3080,3328,3531,3736
+Wind direction,,60,,1328,2849,4171,5442,6594,7808,8896,9898,10962,12045,13237
+Wind discontinuity,,85,,,,,,,,,,,,
+Wind loading,,85,,,,1,2,2,4,4,4,5,5,5
+Wind of 120 days,,85,,,,,,,,,,,,
+Wind radii,,85,,8,17,28,42,52,62,69,76,84,93,99
+Wind run,,85,,,1,2,2,2,2,2,2,2,2,2
+Wind shadow,,85,,,,,,,,,,,,2
+Wind shear,,60,,82,169,259,346,424,493,544,590,636,685,727
+Wind shift,,85,,13,36,54,77,91,106,115,132,134,150,159
+Wind slab,,85,,,1,2,2,2,2,2,2,2,2,2
+Wind speed,,30,,1757,4023,6005,7958,9676,11452,13080,14622,16459,18267,20226
+Wind speed probabilities,,85,,,6,9,12,12,13,14,15,16,17,17
+Wind throw,,85,,7,16,24,37,46,62,66,70,79,88,89
+Wind waves,,85,,16,35,45,62,73,81,88,97,106,120,125
+Winds aloft,,85,,32,66,87,121,138,152,167,182,191,206,217
+Windstorm,,60,,32,63,89,111,138,164,195,215,235,257,288
+Windsurfing conditions,,85,,,,,,,,,,,,
+Winkler index,,85,,,,,,,,,,,,
+Winter storm,,30,,86,194,299,415,498,595,691,814,951,1086,1225
+Winter storm severity,,85,,,,,,,,,,1,1,1
+Winterkill risk,,85,,,,,,,,,,,,
+Wintry mix,,60,,40,93,131,171,202,242,272,306,352,383,420
+Wisperwind,,85,,,,,,,,,,,,
+Witch of November,,85,,,,1,1,1,1,1,1,1,1,1
+Wreckhouse winds,,85,,,,,,,,1,1,1,1,1
+Yamaji wind,,85,,,,,,,,,,,,
+Yamase,,85,,,,,,,,,,,,
+Yellow dust,,85,,7,14,18,20,25,28,30,36,41,46,48
+Yıldız,,85,,,,,,,,,,,,
+Zonal flow,,85,,,,,,1,2,2,2,2,2,2
+Zonda wind,,85,,2,2,3,4,4,5,5,6,6,6,6
+Épisode cévenol,,85,,,,,,,,,,,,
+Überwind,,85,,,,,,,,,,,,
