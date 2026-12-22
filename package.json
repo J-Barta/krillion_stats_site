@@ -2,7 +2,7 @@
   "name": "krillion_stats_site",
   "private": true,
   "type": "module",
-  "homepage": "https://jbarta.github.io/krillion_stats_site",
+  "homepage": "https://j-barta.github.io/krillion_stats_site",
   "scripts": {
     "predev": "node scripts/generate-data-index.mjs",
     "build": "react-router build",
