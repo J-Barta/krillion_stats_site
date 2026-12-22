@@ -304,6 +304,8 @@ export default function Home() {
         </ScatterChart>
       </ChartContainer>
 
+      <p>test change</p>
+
       
       {/* <Card className="w-full max-w-sm">
         <CardHeader>
