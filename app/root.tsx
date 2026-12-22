@@ -40,6 +40,14 @@ export default function App() {
   return <Outlet />
 }
 
+export function HydrateFallback() {
+  return (
+    <main className="container mx-auto p-4 pt-16">
+      Loading...
+    </main>
+  )
+}
+
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
   let message = "Oops!"
   let details = "An unexpected error occurred."
