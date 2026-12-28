@@ -12,7 +12,6 @@ import { scaleSequential } from "d3-scale";
 import { interpolateWarm } from 'd3-scale-chromatic';
 import React from "react";
 import { ButtonGroup } from "~/components/ui/button-group";
-import { format } from 'date-fns';
 
 
 type DataManifest = {
@@ -35,12 +34,19 @@ type Prompt = {
 
 // Format back to readable date for timestamps
 const formatDateToHours = (unixTime: number) => {
-  return new Date(unixTime).toTimeString().split(' ')[0]; // Returns only the time part
+  const date = new Date(unixTime)
+  return `${date.getUTCHours().toString().padStart(2, "0")}:${date
+    .getUTCMinutes()
+    .toString()
+    .padStart(2, "0")}:${date.getUTCSeconds().toString().padStart(2, "0")}`
 };
 
-// Format back to readable date for timestamps
+// Format timestamps using their UTC date components so local browser timezones cannot shift the day.
 const formatDateToDay = (unixTime: number) => {
-  return format(unixTime, "MM-dd-yyyy"); // Returns only the time part
+  const date = new Date(unixTime)
+  const month = (date.getUTCMonth() + 1).toString().padStart(2, "0")
+  const day = date.getUTCDate().toString().padStart(2, "0")
+  return `${month}-${day}-${date.getUTCFullYear()}`
 };
 
 const compactFormatter = new Intl.NumberFormat('en-US', {
