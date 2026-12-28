@@ -33,7 +33,7 @@ export function DateSelector({availableDates, date, changeDate}:
   )
 
   return (
-    <Card className="mx-auto w-fit p-0">
+    <Card className="mx-auto w-fit p-0 m-0">
       <CardContent className="p-0">
         <Calendar
           mode="single"

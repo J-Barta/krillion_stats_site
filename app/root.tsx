@@ -10,6 +10,8 @@ import {
 import type { Route } from "./+types/root"
 import "./app.css"
 import { ThemeProvider } from "next-themes"
+import { Spinner } from "./components/ui/spinner"
+import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./components/ui/card"
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -42,8 +44,10 @@ export default function App() {
 
 export function HydrateFallback() {
   return (
-    <main className="container mx-auto p-4 pt-16">
-      Loading...
+    <main className="container mx-auto p-4 flex justify-center items-center h-screen text-4xl">
+      Loading
+      <span className="w-4"/>
+      <Spinner className="size-8"/>
     </main>
   )
 }
