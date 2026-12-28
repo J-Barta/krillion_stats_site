@@ -487,136 +487,153 @@ export default function Home() {
 
         </CardContent>
       </Card>
+      
+      <Card className="m-4">
+        <CardHeader>
+          <CardTitle>{selectedPrompt ? `Answer Frequency for: ${selectedPrompt?.prompt}`: "Answer Frequency"}</CardTitle>
+          <CardDescription className="flex items-center">Answer frequency as a percent of answers vs. time</CardDescription>
+        </CardHeader>
+        <CardContent>
+          <ChartContainer config={{}}>
+            <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
+              <CartesianGrid strokeDasharray="3 3" />
 
-      <ChartContainer config={{}}>
-        <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
-          <CartesianGrid strokeDasharray="3 3" />
+              {/* 3. Set type="number", domain to auto-fit data, and apply tickFormatter */}
+              <XAxis
+                type="number"
+                dataKey="x"
+                name="Date"
+                domain={["auto", "auto"]}
+                tickFormatter={formatDateToHours}
+              />
 
-          {/* 3. Set type="number", domain to auto-fit data, and apply tickFormatter */}
-          <XAxis
-            type="number"
-            dataKey="x"
-            name="Date"
-            domain={["auto", "auto"]}
-            tickFormatter={formatDateToHours}
-          />
+              <YAxis
+                type="number"
+                dataKey="y"
+                name="Value"
+                label={{
+                  value: "Answer Frequency (%)",
+                  angle: -90,
+                  position: 'insideLeft',
+                  style: { textAnchor: 'middle' },
+                }}
+                tickFormatter={formatCompactNumber}
+              />
 
-          <YAxis
-            type="number"
-            dataKey="y"
-            name="Value"
-            label={{
-              value: "Answer Frequency (%)",
-              angle: -90,
-              position: 'insideLeft',
-              style: { textAnchor: 'middle' },
-            }}
-            tickFormatter={formatCompactNumber}
-          />
+              {promptChartData.filter((series) => activeAnswers.includes(series.name)).map((series) => (
+                <Scatter
+                  key={series.name}
+                  name={series.name}
+                  data={series.data}
+                  fill={series.color}
+                  line
+                />
+              ))}
 
-          {promptChartData.filter((series) => activeAnswers.includes(series.name)).map((series) => (
-            <Scatter
-              key={series.name}
-              name={series.name}
-              data={series.data}
-              fill={series.color}
-              line
-            />
-          ))}
+              <Legend 
+                position="right" 
+                itemSorter={(item) =>{
+                  const valueString = item.value as string
 
-          <Legend 
-            position="right" 
-            itemSorter={(item) =>{
-              const valueString = item.value as string
+                  return Number(valueString.split('.')[0])
+                }}
+              />
 
-              return Number(valueString.split('.')[0])
-            }}
-          />
+              <ChartTooltip content={
+                <ChartTooltipContent
+                  hideLabel
+                  formatter={(value, name, item) => {
+                    // `item.payload` holds the full data object for the hovered point
+                    const point = item.payload
 
-          <ChartTooltip content={
-            <ChartTooltipContent
-              hideLabel
-              formatter={(value, name, item) => {
-                // `item.payload` holds the full data object for the hovered point
-                const point = item.payload
+                    return (
+                      <div className="flex w-full items-center justify-between gap-4">
+                        <span className="text-muted-foreground">{name}</span>
+                        <span className="font-mono font-medium tabular-nums">
+                          {name === "Date"
+                            ? formatDateToHours(Number(value))
+                            : `${Number(value).toFixed(2)}%`}
+                        </span>
+                      </div>
+                    )
+                  }}
+                />
+              } />
+            </ScatterChart>
+          </ChartContainer>
+        </CardContent>
+      </Card>
+      
+      <Card className="m-4">
+        <CardHeader>
+          <CardTitle>{date ? `Responses over Time for ${date?.toDateString()}`: "Responses over Time"}</CardTitle>
+          <CardDescription className="flex items-center">Number of responses for each prompt vs. time</CardDescription>
+        </CardHeader>
+        <CardContent>
+          
+          <ChartContainer config={{}}>
 
-                return (
-                  <div className="flex w-full items-center justify-between gap-4">
-                    <span className="text-muted-foreground">{name}</span>
-                    <span className="font-mono font-medium tabular-nums">
-                      {name === "Date"
-                        ? formatDateToHours(Number(value))
-                        : `${Number(value).toFixed(2)}%`}
-                    </span>
-                  </div>
-                )
-              }}
-            />
-          } />
-        </ScatterChart>
-      </ChartContainer>
+            <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
+              <CartesianGrid strokeDasharray="3 3" />
 
-      <ChartContainer config={{}}>
+              {/* Define dataKeys on the axes so every <Scatter> knows which fields to read */}
+              <XAxis
+                type="number"
+                dataKey="x"
+                name="Date"
+                domain={["auto", "auto"]}
+                tickFormatter={formatDateToHours}
+              />
+              <YAxis
+                type="number"
+                dataKey="y"
+                name="Value"
+                label={{
+                  value: "Total Responses",
+                  angle: -90,
+                  position: 'insideLeft',
+                  style: { textAnchor: 'middle' },
+                }}
+                tickFormatter={formatCompactNumber}
+              />
 
-        <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
-          <CartesianGrid strokeDasharray="3 3" />
+              <Legend align="right" verticalAlign="middle" layout="vertical" width="25%" />
 
-          {/* Define dataKeys on the axes so every <Scatter> knows which fields to read */}
-          <XAxis
-            type="number"
-            dataKey="x"
-            name="Date"
-            domain={["auto", "auto"]}
-            tickFormatter={formatDateToHours}
-          />
-          <YAxis
-            type="number"
-            dataKey="y"
-            name="Value"
-            label={{
-              value: "Total Responses",
-              angle: -90,
-              position: 'insideLeft',
-              style: { textAnchor: 'middle' },
-            }}
-            tickFormatter={formatCompactNumber}
-          />
+              {/* Dynamically generate a <Scatter> omponent for each series */}
+              {allPromptsTotalData.map((series) => (
+                <Scatter
+                  key={series.name}
+                  name={series.name}
+                  data={series.data}
+                  fill={series.color}
+                  line
+                />
+              ))}
 
-          <Legend align="right" verticalAlign="middle" layout="vertical" width="25%" />
+              <ChartTooltip content={
+                <ChartTooltipContent
+                  hideLabel
+                  formatter={(value, name, item) => {
+                    // `item.payload` holds the full data object for the hovered point
+                    const point = item.payload
 
-          {/* Dynamically generate a <Scatter> omponent for each series */}
-          {allPromptsTotalData.map((series) => (
-            <Scatter
-              key={series.name}
-              name={series.name}
-              data={series.data}
-              fill={series.color}
-              line
-            />
-          ))}
-
-          <ChartTooltip content={
-            <ChartTooltipContent
-              hideLabel
-              formatter={(value, name, item) => {
-                // `item.payload` holds the full data object for the hovered point
-                const point = item.payload
-
-                return (
-                  <div className="flex w-full items-center justify-between gap-4">
-                    <span className="text-muted-foreground">{name}</span>
-                    <span className="font-mono font-medium tabular-nums">
-                      {name === "Date"
-                        ? formatDateToHours(Number(value))
-                        : `${formatCompactNumber(Number(value))}`}
-                    </span>
-                  </div>
-                )
-              }}
-            />
-          } />
-        </ScatterChart>
-      </ChartContainer>
+                    return (
+                      <div className="flex w-full items-center justify-between gap-4">
+                        <span className="text-muted-foreground">{name}</span>
+                        <span className="font-mono font-medium tabular-nums">
+                          {name === "Date"
+                            ? formatDateToHours(Number(value))
+                            : `${formatCompactNumber(Number(value))}`}
+                        </span>
+                      </div>
+                    )
+                  }}
+                />
+              } />
+            </ScatterChart>
+          </ChartContainer>
+        </CardContent>
+      </Card>
     </div>
   )
 }
