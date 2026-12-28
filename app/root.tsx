@@ -23,6 +23,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
         {/* <link rel="icon" type="image/x-icon" href={`${import.meta.env.BASE_URL}favicon.ico`} /> */}
         <link rel="icon" type="image/x-icon" href={`${import.meta.env.BASE_URL}icon.png`} />
+        <title>Krillion Stats</title>
       </head>
       <body suppressHydrationWarning>
         <ThemeProvider
