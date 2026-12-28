@@ -1,0 +1,19 @@
+[project]
+name = "krillion-stats-site"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "J-Barta", email = "53406552+J-Barta@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "tzdata>=2026.6",
+]
+
+[project.scripts]
+krillion-stats-site = "krillion_stats_site:main"
+
+[build-system]
+requires = ["uv_build>=0.12.24,<0.13.0"]
+build-backend = "uv_build"
