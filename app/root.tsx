@@ -11,15 +11,7 @@ import type { Route } from "./+types/root"
 import "./app.css"
 import { ThemeProvider } from "next-themes"
 import { Spinner } from "./components/ui/spinner"
-import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./components/ui/card"
 
-// import type { LinksFunction } from "react-router";
-
-// export const links: LinksFunction = () => [
-//   { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-//   // Or for an SVG:
-//   // { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-// ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (

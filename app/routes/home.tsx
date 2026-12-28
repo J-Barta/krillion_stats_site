@@ -446,7 +446,7 @@ export default function Home() {
             </Combobox>
           </div>
 
-          <div className="flex flex-col justify-between">
+          <div className="flex flex-col justify-between items-center">
             <div>
               <p><b>Active Answers</b></p>
 
