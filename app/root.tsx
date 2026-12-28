@@ -13,6 +13,14 @@ import { ThemeProvider } from "next-themes"
 import { Spinner } from "./components/ui/spinner"
 import { Card, CardAction, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./components/ui/card"
 
+// import type { LinksFunction } from "react-router";
+
+// export const links: LinksFunction = () => [
+//   { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+//   // Or for an SVG:
+//   // { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+// ];
+
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
@@ -21,6 +29,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
         <Links />
+        {/* <link rel="icon" type="image/x-icon" href={`${import.meta.env.BASE_URL}favicon.ico`} /> */}
+        <link rel="icon" type="image/x-icon" href={`${import.meta.env.BASE_URL}icon.png`} />
       </head>
       <body suppressHydrationWarning>
         <ThemeProvider
