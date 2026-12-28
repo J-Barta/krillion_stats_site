@@ -11,3 +11,4 @@ build
 
 # Local secrets
 pushbullet_secrets.json
+public/data/manifest.json
