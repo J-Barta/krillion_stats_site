@@ -12,6 +12,7 @@ import { scaleSequential } from "d3-scale";
 import { interpolateWarm } from 'd3-scale-chromatic';
 import React from "react";
 import { ButtonGroup } from "~/components/ui/button-group";
+import { Slider } from "~/components/ui/slider";
 
 
 type DataManifest = {
@@ -123,6 +124,10 @@ export default function Home() {
   const [totalPlayersData, setTotalPlayersData] = useState<{ name: string, color: string, data: { x: number, y: number }[] }[]>([])
   const [totalPlayersChart, setTotalPlayersChart] = useState<{ name: string, color: string, data: { x: number, y: number }[] }[]>([])
   const [activeOverallIds, setActiveOverallIds] = useState<number[]>([7])
+  const [activeDateRange, setActiveDateRange] = useState<number[]>([])
+
+  const [minDate, setMinDate] = useState<number>(-1)
+  const [maxDate, setMaxDate] = useState<number>(-1)
 
   const [prompts, setPrompts] = useState<Prompt[]>([])
 
@@ -153,6 +158,13 @@ export default function Home() {
         manifest.folders.sort((a, b) => Date.parse(a.name) - Date.parse(b.name))
 
         const dates = manifest.folders.map(folder => Date.parse(folder.name))
+
+        setMinDate(dates[0])
+        setMaxDate(dates[dates.length - 1])
+        
+        setActiveDateRange([dates[0], dates[dates.length - 1]])
+
+        console.log(dates[0], dates[dates.length -1])
 
         const promptCounts: number[][] = Array.from({ length: 7 }, () => [])
 
@@ -207,10 +219,13 @@ export default function Home() {
   }, [])
 
   useEffect(() => {
+    const filteredData = structuredClone(totalPlayersData.filter((val, i) => activeOverallIds.includes(i)))
 
-    setTotalPlayersChart(totalPlayersData.filter((val, i) => activeOverallIds.includes(i)))
+    filteredData.forEach((e) => e.data = e.data.filter((el) => el.x >= activeDateRange[0] && el.x <= activeDateRange[1]))
 
-  }, [activeOverallIds, totalPlayersData])
+    setTotalPlayersChart(filteredData)
+
+  }, [activeOverallIds, totalPlayersData, activeDateRange])
 
   const handleDateChange = (date: Date | undefined) => {
     setDate(date)
@@ -397,6 +412,26 @@ export default function Home() {
               } />
             </ScatterChart>
           </ChartContainer>
+
+          <div className="flex flex-col items-center m-4">
+            <Label id="date-label" className="mb-10">Select Date Range to Show</Label>
+            <Slider
+              defaultValue={[25, 50]}
+              min={minDate}
+              max={maxDate}
+              step={1000*60*60*24}
+              className="w-full"
+              value={activeDateRange}
+              onValueChange={(val) => {setActiveDateRange(val as number[])}}
+              aria-labelledby="date-label"
+              thumbLabels={[formatDateToDay(activeDateRange[0]), formatDateToDay(activeDateRange[1])]}
+            >
+            </Slider>
+            <div className="flex w-full justify-between">
+              <p>{formatDateToDay(minDate)}</p>
+              <p>{formatDateToDay(maxDate)}</p>
+            </div>            
+          </div>
 
         </CardContent>
       </Card>
