@@ -5005,3 +5005,688 @@ Updated public/data/2027-01-01/p5.csv (868 answers, 29 snapshots)
 Updated public/data/2027-01-01/p6.csv (10118 answers, 29 snapshots)
 Updated public/data/2027-01-01/p7.csv (808 answers, 29 snapshots)
 Finished.
+[master 1cdff58] Pull Data: 2027-01-01 12:00:03
+ 15 files changed, 147560 insertions(+), 100828 deletions(-)
+ create mode 100644 public/data/2027-01-01/p1.csv
+ create mode 100644 public/data/2027-01-01/p2.csv
+ create mode 100644 public/data/2027-01-01/p3.csv
+ create mode 100644 public/data/2027-01-01/p4.csv
+ create mode 100644 public/data/2027-01-01/p5.csv
+ create mode 100644 public/data/2027-01-01/p6.csv
+ create mode 100644 public/data/2027-01-01/p7.csv
+To https://github.com/J-Barta/krillion_stats_site.git
+   cee7f2f..1cdff58  master -> master
+From https://github.com/J-Barta/krillion_stats_site
+   e5df3f4..58e2673  gh-pages   -> origin/gh-pages
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T12:14:54.817Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (16452 answers, 30 snapshots)
+Updated public/data/2027-01-01/p2.csv (6933 answers, 30 snapshots)
+Updated public/data/2027-01-01/p3.csv (8114 answers, 30 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 30 snapshots)
+Updated public/data/2027-01-01/p5.csv (869 answers, 30 snapshots)
+Updated public/data/2027-01-01/p6.csv (10227 answers, 30 snapshots)
+Updated public/data/2027-01-01/p7.csv (808 answers, 30 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T12:29:39.311Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (16630 answers, 31 snapshots)
+Updated public/data/2027-01-01/p2.csv (6978 answers, 31 snapshots)
+Updated public/data/2027-01-01/p3.csv (8180 answers, 31 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 31 snapshots)
+Updated public/data/2027-01-01/p5.csv (869 answers, 31 snapshots)
+Updated public/data/2027-01-01/p6.csv (10325 answers, 31 snapshots)
+Updated public/data/2027-01-01/p7.csv (810 answers, 31 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T12:44:46.668Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (16782 answers, 32 snapshots)
+Updated public/data/2027-01-01/p2.csv (7027 answers, 32 snapshots)
+Updated public/data/2027-01-01/p3.csv (8237 answers, 32 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 32 snapshots)
+Updated public/data/2027-01-01/p5.csv (870 answers, 32 snapshots)
+Updated public/data/2027-01-01/p6.csv (10432 answers, 32 snapshots)
+Updated public/data/2027-01-01/p7.csv (810 answers, 32 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T12:59:52.567Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (16958 answers, 33 snapshots)
+Updated public/data/2027-01-01/p2.csv (7059 answers, 33 snapshots)
+Updated public/data/2027-01-01/p3.csv (8295 answers, 33 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 33 snapshots)
+Updated public/data/2027-01-01/p5.csv (874 answers, 33 snapshots)
+Updated public/data/2027-01-01/p6.csv (10546 answers, 33 snapshots)
+Updated public/data/2027-01-01/p7.csv (812 answers, 33 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T13:14:54.682Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17126 answers, 34 snapshots)
+Updated public/data/2027-01-01/p2.csv (7095 answers, 34 snapshots)
+Updated public/data/2027-01-01/p3.csv (8351 answers, 34 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 34 snapshots)
+Updated public/data/2027-01-01/p5.csv (875 answers, 34 snapshots)
+Updated public/data/2027-01-01/p6.csv (10630 answers, 34 snapshots)
+Updated public/data/2027-01-01/p7.csv (813 answers, 34 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T13:29:32.440Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17288 answers, 35 snapshots)
+Updated public/data/2027-01-01/p2.csv (7131 answers, 35 snapshots)
+Updated public/data/2027-01-01/p3.csv (8403 answers, 35 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 35 snapshots)
+Updated public/data/2027-01-01/p5.csv (879 answers, 35 snapshots)
+Updated public/data/2027-01-01/p6.csv (10748 answers, 35 snapshots)
+Updated public/data/2027-01-01/p7.csv (813 answers, 35 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T13:44:39.509Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17454 answers, 36 snapshots)
+Updated public/data/2027-01-01/p2.csv (7173 answers, 36 snapshots)
+Updated public/data/2027-01-01/p3.csv (8462 answers, 36 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 36 snapshots)
+Updated public/data/2027-01-01/p5.csv (880 answers, 36 snapshots)
+Updated public/data/2027-01-01/p6.csv (10854 answers, 36 snapshots)
+Updated public/data/2027-01-01/p7.csv (814 answers, 36 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T13:59:44.408Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17641 answers, 37 snapshots)
+Updated public/data/2027-01-01/p2.csv (7212 answers, 37 snapshots)
+Updated public/data/2027-01-01/p3.csv (8524 answers, 37 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 37 snapshots)
+Updated public/data/2027-01-01/p5.csv (880 answers, 37 snapshots)
+Updated public/data/2027-01-01/p6.csv (10960 answers, 37 snapshots)
+Updated public/data/2027-01-01/p7.csv (814 answers, 37 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T14:14:59.503Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17817 answers, 38 snapshots)
+Updated public/data/2027-01-01/p2.csv (7256 answers, 38 snapshots)
+Updated public/data/2027-01-01/p3.csv (8586 answers, 38 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 38 snapshots)
+Updated public/data/2027-01-01/p5.csv (883 answers, 38 snapshots)
+Updated public/data/2027-01-01/p6.csv (11070 answers, 38 snapshots)
+Updated public/data/2027-01-01/p7.csv (814 answers, 38 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T14:29:50.498Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (17984 answers, 39 snapshots)
+Updated public/data/2027-01-01/p2.csv (7293 answers, 39 snapshots)
+Updated public/data/2027-01-01/p3.csv (8637 answers, 39 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 39 snapshots)
+Updated public/data/2027-01-01/p5.csv (885 answers, 39 snapshots)
+Updated public/data/2027-01-01/p6.csv (11169 answers, 39 snapshots)
+Updated public/data/2027-01-01/p7.csv (816 answers, 39 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T14:44:57.802Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (18149 answers, 40 snapshots)
+Updated public/data/2027-01-01/p2.csv (7336 answers, 40 snapshots)
+Updated public/data/2027-01-01/p3.csv (8697 answers, 40 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 40 snapshots)
+Updated public/data/2027-01-01/p5.csv (886 answers, 40 snapshots)
+Updated public/data/2027-01-01/p6.csv (11266 answers, 40 snapshots)
+Updated public/data/2027-01-01/p7.csv (817 answers, 40 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T14:59:49.722Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (18339 answers, 41 snapshots)
+Updated public/data/2027-01-01/p2.csv (7381 answers, 41 snapshots)
+Updated public/data/2027-01-01/p3.csv (8742 answers, 41 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 41 snapshots)
+Updated public/data/2027-01-01/p5.csv (889 answers, 41 snapshots)
+Updated public/data/2027-01-01/p6.csv (11377 answers, 41 snapshots)
+Updated public/data/2027-01-01/p7.csv (819 answers, 41 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T15:15:01.069Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (18502 answers, 42 snapshots)
+Updated public/data/2027-01-01/p2.csv (7419 answers, 42 snapshots)
+Updated public/data/2027-01-01/p3.csv (8797 answers, 42 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 42 snapshots)
+Updated public/data/2027-01-01/p5.csv (890 answers, 42 snapshots)
+Updated public/data/2027-01-01/p6.csv (11482 answers, 42 snapshots)
+Updated public/data/2027-01-01/p7.csv (820 answers, 42 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T15:29:36.670Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (18678 answers, 43 snapshots)
+Updated public/data/2027-01-01/p2.csv (7461 answers, 43 snapshots)
+Updated public/data/2027-01-01/p3.csv (8863 answers, 43 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 43 snapshots)
+Updated public/data/2027-01-01/p5.csv (890 answers, 43 snapshots)
+Updated public/data/2027-01-01/p6.csv (11590 answers, 43 snapshots)
+Updated public/data/2027-01-01/p7.csv (820 answers, 43 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T15:44:40.037Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (18835 answers, 44 snapshots)
+Updated public/data/2027-01-01/p2.csv (7500 answers, 44 snapshots)
+Updated public/data/2027-01-01/p3.csv (8934 answers, 44 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 44 snapshots)
+Updated public/data/2027-01-01/p5.csv (893 answers, 44 snapshots)
+Updated public/data/2027-01-01/p6.csv (11692 answers, 44 snapshots)
+Updated public/data/2027-01-01/p7.csv (821 answers, 44 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T15:59:46.591Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19020 answers, 45 snapshots)
+Updated public/data/2027-01-01/p2.csv (7536 answers, 45 snapshots)
+Updated public/data/2027-01-01/p3.csv (8990 answers, 45 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 45 snapshots)
+Updated public/data/2027-01-01/p5.csv (896 answers, 45 snapshots)
+Updated public/data/2027-01-01/p6.csv (11797 answers, 45 snapshots)
+Updated public/data/2027-01-01/p7.csv (822 answers, 45 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T16:14:50.562Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19179 answers, 46 snapshots)
+Updated public/data/2027-01-01/p2.csv (7567 answers, 46 snapshots)
+Updated public/data/2027-01-01/p3.csv (9042 answers, 46 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 46 snapshots)
+Updated public/data/2027-01-01/p5.csv (896 answers, 46 snapshots)
+Updated public/data/2027-01-01/p6.csv (11903 answers, 46 snapshots)
+Updated public/data/2027-01-01/p7.csv (822 answers, 46 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T16:29:52.799Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19331 answers, 47 snapshots)
+Updated public/data/2027-01-01/p2.csv (7600 answers, 47 snapshots)
+Updated public/data/2027-01-01/p3.csv (9096 answers, 47 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 47 snapshots)
+Updated public/data/2027-01-01/p5.csv (897 answers, 47 snapshots)
+Updated public/data/2027-01-01/p6.csv (12005 answers, 47 snapshots)
+Updated public/data/2027-01-01/p7.csv (822 answers, 47 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T16:44:35.266Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19488 answers, 48 snapshots)
+Updated public/data/2027-01-01/p2.csv (7626 answers, 48 snapshots)
+Updated public/data/2027-01-01/p3.csv (9150 answers, 48 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 48 snapshots)
+Updated public/data/2027-01-01/p5.csv (899 answers, 48 snapshots)
+Updated public/data/2027-01-01/p6.csv (12106 answers, 48 snapshots)
+Updated public/data/2027-01-01/p7.csv (823 answers, 48 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T16:59:49.395Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19661 answers, 49 snapshots)
+Updated public/data/2027-01-01/p2.csv (7660 answers, 49 snapshots)
+Updated public/data/2027-01-01/p3.csv (9199 answers, 49 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 49 snapshots)
+Updated public/data/2027-01-01/p5.csv (902 answers, 49 snapshots)
+Updated public/data/2027-01-01/p6.csv (12202 answers, 49 snapshots)
+Updated public/data/2027-01-01/p7.csv (823 answers, 49 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T17:14:59.616Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19826 answers, 50 snapshots)
+Updated public/data/2027-01-01/p2.csv (7701 answers, 50 snapshots)
+Updated public/data/2027-01-01/p3.csv (9265 answers, 50 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 50 snapshots)
+Updated public/data/2027-01-01/p5.csv (906 answers, 50 snapshots)
+Updated public/data/2027-01-01/p6.csv (12314 answers, 50 snapshots)
+Updated public/data/2027-01-01/p7.csv (823 answers, 50 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T17:29:59.948Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (19983 answers, 51 snapshots)
+Updated public/data/2027-01-01/p2.csv (7725 answers, 51 snapshots)
+Updated public/data/2027-01-01/p3.csv (9312 answers, 51 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 51 snapshots)
+Updated public/data/2027-01-01/p5.csv (909 answers, 51 snapshots)
+Updated public/data/2027-01-01/p6.csv (12405 answers, 51 snapshots)
+Updated public/data/2027-01-01/p7.csv (823 answers, 51 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T17:44:33.746Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20147 answers, 52 snapshots)
+Updated public/data/2027-01-01/p2.csv (7757 answers, 52 snapshots)
+Updated public/data/2027-01-01/p3.csv (9365 answers, 52 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 52 snapshots)
+Updated public/data/2027-01-01/p5.csv (911 answers, 52 snapshots)
+Updated public/data/2027-01-01/p6.csv (12502 answers, 52 snapshots)
+Updated public/data/2027-01-01/p7.csv (823 answers, 52 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T17:59:38.513Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20311 answers, 53 snapshots)
+Updated public/data/2027-01-01/p2.csv (7784 answers, 53 snapshots)
+Updated public/data/2027-01-01/p3.csv (9432 answers, 53 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 53 snapshots)
+Updated public/data/2027-01-01/p5.csv (912 answers, 53 snapshots)
+Updated public/data/2027-01-01/p6.csv (12611 answers, 53 snapshots)
+Updated public/data/2027-01-01/p7.csv (825 answers, 53 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T18:14:47.446Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20455 answers, 54 snapshots)
+Updated public/data/2027-01-01/p2.csv (7821 answers, 54 snapshots)
+Updated public/data/2027-01-01/p3.csv (9494 answers, 54 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 54 snapshots)
+Updated public/data/2027-01-01/p5.csv (915 answers, 54 snapshots)
+Updated public/data/2027-01-01/p6.csv (12722 answers, 54 snapshots)
+Updated public/data/2027-01-01/p7.csv (826 answers, 54 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T18:29:48.714Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20593 answers, 55 snapshots)
+Updated public/data/2027-01-01/p2.csv (7852 answers, 55 snapshots)
+Updated public/data/2027-01-01/p3.csv (9531 answers, 55 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 55 snapshots)
+Updated public/data/2027-01-01/p5.csv (916 answers, 55 snapshots)
+Updated public/data/2027-01-01/p6.csv (12823 answers, 55 snapshots)
+Updated public/data/2027-01-01/p7.csv (827 answers, 55 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T18:44:35.094Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20754 answers, 56 snapshots)
+Updated public/data/2027-01-01/p2.csv (7882 answers, 56 snapshots)
+Updated public/data/2027-01-01/p3.csv (9571 answers, 56 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 56 snapshots)
+Updated public/data/2027-01-01/p5.csv (916 answers, 56 snapshots)
+Updated public/data/2027-01-01/p6.csv (12907 answers, 56 snapshots)
+Updated public/data/2027-01-01/p7.csv (828 answers, 56 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T18:59:33.430Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20862 answers, 57 snapshots)
+Updated public/data/2027-01-01/p2.csv (7909 answers, 57 snapshots)
+Updated public/data/2027-01-01/p3.csv (9617 answers, 57 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 57 snapshots)
+Updated public/data/2027-01-01/p5.csv (917 answers, 57 snapshots)
+Updated public/data/2027-01-01/p6.csv (12995 answers, 57 snapshots)
+Updated public/data/2027-01-01/p7.csv (829 answers, 57 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T19:14:33.644Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (20996 answers, 58 snapshots)
+Updated public/data/2027-01-01/p2.csv (7930 answers, 58 snapshots)
+Updated public/data/2027-01-01/p3.csv (9660 answers, 58 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 58 snapshots)
+Updated public/data/2027-01-01/p5.csv (918 answers, 58 snapshots)
+Updated public/data/2027-01-01/p6.csv (13068 answers, 58 snapshots)
+Updated public/data/2027-01-01/p7.csv (829 answers, 58 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T19:29:36.601Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21123 answers, 59 snapshots)
+Updated public/data/2027-01-01/p2.csv (7962 answers, 59 snapshots)
+Updated public/data/2027-01-01/p3.csv (9700 answers, 59 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 59 snapshots)
+Updated public/data/2027-01-01/p5.csv (920 answers, 59 snapshots)
+Updated public/data/2027-01-01/p6.csv (13146 answers, 59 snapshots)
+Updated public/data/2027-01-01/p7.csv (829 answers, 59 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T19:44:43.635Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21236 answers, 60 snapshots)
+Updated public/data/2027-01-01/p2.csv (7986 answers, 60 snapshots)
+Updated public/data/2027-01-01/p3.csv (9754 answers, 60 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 60 snapshots)
+Updated public/data/2027-01-01/p5.csv (921 answers, 60 snapshots)
+Updated public/data/2027-01-01/p6.csv (13215 answers, 60 snapshots)
+Updated public/data/2027-01-01/p7.csv (829 answers, 60 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T19:59:42.119Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21362 answers, 61 snapshots)
+Updated public/data/2027-01-01/p2.csv (8008 answers, 61 snapshots)
+Updated public/data/2027-01-01/p3.csv (9799 answers, 61 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 61 snapshots)
+Updated public/data/2027-01-01/p5.csv (921 answers, 61 snapshots)
+Updated public/data/2027-01-01/p6.csv (13276 answers, 61 snapshots)
+Updated public/data/2027-01-01/p7.csv (829 answers, 61 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T20:14:46.034Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21480 answers, 62 snapshots)
+Updated public/data/2027-01-01/p2.csv (8027 answers, 62 snapshots)
+Updated public/data/2027-01-01/p3.csv (9831 answers, 62 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 62 snapshots)
+Updated public/data/2027-01-01/p5.csv (924 answers, 62 snapshots)
+Updated public/data/2027-01-01/p6.csv (13343 answers, 62 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 62 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T20:29:46.966Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21602 answers, 63 snapshots)
+Updated public/data/2027-01-01/p2.csv (8047 answers, 63 snapshots)
+Updated public/data/2027-01-01/p3.csv (9868 answers, 63 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 63 snapshots)
+Updated public/data/2027-01-01/p5.csv (924 answers, 63 snapshots)
+Updated public/data/2027-01-01/p6.csv (13406 answers, 63 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 63 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T20:44:55.781Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21703 answers, 64 snapshots)
+Updated public/data/2027-01-01/p2.csv (8060 answers, 64 snapshots)
+Updated public/data/2027-01-01/p3.csv (9909 answers, 64 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 64 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 64 snapshots)
+Updated public/data/2027-01-01/p6.csv (13486 answers, 64 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 64 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T20:59:50.887Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21810 answers, 65 snapshots)
+Updated public/data/2027-01-01/p2.csv (8079 answers, 65 snapshots)
+Updated public/data/2027-01-01/p3.csv (9944 answers, 65 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 65 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 65 snapshots)
+Updated public/data/2027-01-01/p6.csv (13540 answers, 65 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 65 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T21:14:34.421Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (21913 answers, 66 snapshots)
+Updated public/data/2027-01-01/p2.csv (8092 answers, 66 snapshots)
+Updated public/data/2027-01-01/p3.csv (9983 answers, 66 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 66 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 66 snapshots)
+Updated public/data/2027-01-01/p6.csv (13590 answers, 66 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 66 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T21:29:54.019Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22017 answers, 67 snapshots)
+Updated public/data/2027-01-01/p2.csv (8111 answers, 67 snapshots)
+Updated public/data/2027-01-01/p3.csv (10021 answers, 67 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 67 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 67 snapshots)
+Updated public/data/2027-01-01/p6.csv (13655 answers, 67 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 67 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T21:44:52.814Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22096 answers, 68 snapshots)
+Updated public/data/2027-01-01/p2.csv (8128 answers, 68 snapshots)
+Updated public/data/2027-01-01/p3.csv (10056 answers, 68 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 68 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 68 snapshots)
+Updated public/data/2027-01-01/p6.csv (13697 answers, 68 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 68 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T21:59:48.498Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22186 answers, 69 snapshots)
+Updated public/data/2027-01-01/p2.csv (8138 answers, 69 snapshots)
+Updated public/data/2027-01-01/p3.csv (10081 answers, 69 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 69 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 69 snapshots)
+Updated public/data/2027-01-01/p6.csv (13747 answers, 69 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 69 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T22:14:52.394Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22259 answers, 70 snapshots)
+Updated public/data/2027-01-01/p2.csv (8159 answers, 70 snapshots)
+Updated public/data/2027-01-01/p3.csv (10123 answers, 70 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 70 snapshots)
+Updated public/data/2027-01-01/p5.csv (925 answers, 70 snapshots)
+Updated public/data/2027-01-01/p6.csv (13799 answers, 70 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 70 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T22:29:55.550Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22326 answers, 71 snapshots)
+Updated public/data/2027-01-01/p2.csv (8176 answers, 71 snapshots)
+Updated public/data/2027-01-01/p3.csv (10156 answers, 71 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 71 snapshots)
+Updated public/data/2027-01-01/p5.csv (928 answers, 71 snapshots)
+Updated public/data/2027-01-01/p6.csv (13858 answers, 71 snapshots)
+Updated public/data/2027-01-01/p7.csv (830 answers, 71 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T22:44:47.427Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22419 answers, 72 snapshots)
+Updated public/data/2027-01-01/p2.csv (8195 answers, 72 snapshots)
+Updated public/data/2027-01-01/p3.csv (10179 answers, 72 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 72 snapshots)
+Updated public/data/2027-01-01/p5.csv (928 answers, 72 snapshots)
+Updated public/data/2027-01-01/p6.csv (13906 answers, 72 snapshots)
+Updated public/data/2027-01-01/p7.csv (831 answers, 72 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T22:59:36.969Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22496 answers, 73 snapshots)
+Updated public/data/2027-01-01/p2.csv (8205 answers, 73 snapshots)
+Updated public/data/2027-01-01/p3.csv (10207 answers, 73 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 73 snapshots)
+Updated public/data/2027-01-01/p5.csv (929 answers, 73 snapshots)
+Updated public/data/2027-01-01/p6.csv (13955 answers, 73 snapshots)
+Updated public/data/2027-01-01/p7.csv (833 answers, 73 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T23:14:38.612Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22572 answers, 74 snapshots)
+Updated public/data/2027-01-01/p2.csv (8210 answers, 74 snapshots)
+Updated public/data/2027-01-01/p3.csv (10227 answers, 74 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 74 snapshots)
+Updated public/data/2027-01-01/p5.csv (930 answers, 74 snapshots)
+Updated public/data/2027-01-01/p6.csv (14006 answers, 74 snapshots)
+Updated public/data/2027-01-01/p7.csv (833 answers, 74 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T23:29:37.602Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22653 answers, 75 snapshots)
+Updated public/data/2027-01-01/p2.csv (8230 answers, 75 snapshots)
+Updated public/data/2027-01-01/p3.csv (10253 answers, 75 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 75 snapshots)
+Updated public/data/2027-01-01/p5.csv (930 answers, 75 snapshots)
+Updated public/data/2027-01-01/p6.csv (14055 answers, 75 snapshots)
+Updated public/data/2027-01-01/p7.csv (833 answers, 75 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T23:44:37.575Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22724 answers, 76 snapshots)
+Updated public/data/2027-01-01/p2.csv (8245 answers, 76 snapshots)
+Updated public/data/2027-01-01/p3.csv (10274 answers, 76 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 76 snapshots)
+Updated public/data/2027-01-01/p5.csv (931 answers, 76 snapshots)
+Updated public/data/2027-01-01/p6.csv (14104 answers, 76 snapshots)
+Updated public/data/2027-01-01/p7.csv (833 answers, 76 snapshots)
+Finished.
+Already up to date.
+Warning: Reveal API returned HTTP 404: Not Found... https://krillion.io/api/reveal?date=2027-01-01; continuing without Reveal metadata.
+API date: 2027-01-01
+Snapshot timestamp: 2027-01-01T23:59:38.435Z
+Prompts found: 7
+Warning: Reveal metadata is missing prompt(s): p1, p2, p3, p4, p5, p6, p7; continuing without metadata for those prompts.
+Updated public/data/2027-01-01/p1.csv (22791 answers, 77 snapshots)
+Updated public/data/2027-01-01/p2.csv (8266 answers, 77 snapshots)
+Updated public/data/2027-01-01/p3.csv (10303 answers, 77 snapshots)
+Updated public/data/2027-01-01/p4.csv (50 answers, 77 snapshots)
+Updated public/data/2027-01-01/p5.csv (932 answers, 77 snapshots)
+Updated public/data/2027-01-01/p6.csv (14153 answers, 77 snapshots)
+Updated public/data/2027-01-01/p7.csv (833 answers, 77 snapshots)
+Finished.
