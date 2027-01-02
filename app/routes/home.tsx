@@ -173,9 +173,9 @@ export default function Home() {
         setFolders(manifest.folders.map((folder) => folder.name))
         setDataDate(new Date(manifest.date))
 
-        console.log(manifest.date)
+        // console.log(manifest.date)
 
-        console.log(formatDateFull(new Date(manifest.date)))
+        // console.log(formatDateFull(new Date(manifest.date)))
 
         //Populate overall player count for all days
         manifest.folders.sort((a, b) => Date.parse(a.name) - Date.parse(b.name))
