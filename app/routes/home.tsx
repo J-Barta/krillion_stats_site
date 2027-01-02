@@ -173,6 +173,10 @@ export default function Home() {
         setFolders(manifest.folders.map((folder) => folder.name))
         setDataDate(new Date(manifest.date))
 
+        console.log(manifest.date)
+
+        console.log(formatDateFull(new Date(manifest.date)))
+
         //Populate overall player count for all days
         manifest.folders.sort((a, b) => Date.parse(a.name) - Date.parse(b.name))
 
@@ -350,7 +354,7 @@ export default function Home() {
     <div>
 
       <h1 className="flex justify-center text-4xl m-4">Krillion Stats Viewer</h1>
-      <p className="flex justify-center text-sm m-4">Data last updated: {formatDateFull(dataDate)}</p>
+      <p className="flex justify-center text-sm text-muted-foreground m-4">Data last updated: {formatDateFull(dataDate)}</p>
 
 
       <Card className="m-4">
