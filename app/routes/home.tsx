@@ -187,7 +187,7 @@ export default function Home() {
         
         setActiveDateRange([dates[0], dates[dates.length - 1]])
 
-        console.log(dates[0], dates[dates.length -1])
+        // console.log(dates[0], dates[dates.length -1])
 
         const promptCounts: number[][] = Array.from({ length: 7 }, () => [])
 
