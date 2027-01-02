@@ -16,6 +16,7 @@ import { Slider } from "~/components/ui/slider";
 
 
 type DataManifest = {
+  date: string,
   folders: {
     name: string
     files: string[]
@@ -49,6 +50,22 @@ const formatDateToDay = (unixTime: number) => {
   const day = date.getUTCDate().toString().padStart(2, "0")
   return `${month}-${day}-${date.getUTCFullYear()}`
 };
+
+function formatDateFull(date: Date | undefined) {
+  const parts = new Intl.DateTimeFormat("en-US", {
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+    hour: "2-digit",
+    minute: "2-digit",
+    second: "2-digit",
+    hour12: true,
+  }).formatToParts(date);
+
+  const map = Object.fromEntries(parts.map(({ type, value }) => [type, value]));
+  
+  return `${map.month}/${map.day}/${map.year} - ${map.hour}:${map.minute}:${map.second} ${map.dayPeriod}`;
+}
 
 const compactFormatter = new Intl.NumberFormat('en-US', {
   notation: 'compact',
@@ -117,6 +134,7 @@ async function fetchPromptCSV(url: string, index: number): Promise<Prompt> {
 
 export default function Home() {
   const [folders, setFolders] = useState<string[]>([])
+  const [dataDate, setDataDate] = useState<Date>()
   const [date, setDate] = useState<Date | undefined>(new Date())
 
   const promptColors = scaleSequential<string>(interpolateWarm).domain([0, 7]);
@@ -153,6 +171,7 @@ export default function Home() {
       })
       .then((manifest) => {
         setFolders(manifest.folders.map((folder) => folder.name))
+        setDataDate(new Date(manifest.date))
 
         //Populate overall player count for all days
         manifest.folders.sort((a, b) => Date.parse(a.name) - Date.parse(b.name))
@@ -331,7 +350,7 @@ export default function Home() {
     <div>
 
       <h1 className="flex justify-center text-4xl m-4">Krillion Stats Viewer</h1>
-
+      <p className="flex justify-center text-sm m-4">Data last updated: {formatDateFull(dataDate)}</p>
 
 
       <Card className="m-4">

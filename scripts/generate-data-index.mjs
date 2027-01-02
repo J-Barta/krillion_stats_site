@@ -86,9 +86,16 @@ const folders = await Promise.all(
 
 folders.sort((a, b) => b.name.localeCompare(a.name))
 
+const now = new Date()
+
+const json = {
+  date: now,
+  folders: folders,
+}
+
 await writeFile(
   join(dataDirectory, "manifest.json"),
-  `${JSON.stringify({ folders }, null, 2)}\n`,
+  `${JSON.stringify(json, null, 2)}\n`,
 )
 
 console.log(`Generated manifest.json with ${folders.length} folders`)
